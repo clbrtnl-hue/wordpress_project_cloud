@@ -3,6 +3,7 @@ builder = "DOCKERFILE"
 dockerfilePath = "Dockerfile"
 
 [deploy]
+startCommand = "docker-entrypoint-railway.sh"
 healthcheckPath = "/wp-admin/install.php"
 healthcheckTimeout = 300
 restartPolicyType = "ON_FAILURE"
