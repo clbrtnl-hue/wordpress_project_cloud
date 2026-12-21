@@ -23,7 +23,7 @@ return array(
         'initials' =>'CB',
         // PROFILE PHOTO URL — PASTE WORDPRESS MEDIA URL
         'photo' =>'',
-        'cover_photo' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/BGG2.jpg',
+        'cover_photo' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/BGG2.jpg',
         'cover_position' => 'center 30%',
         'cutout_photo' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/c7a4b3e6-3924-4ce1-a875-2d882e092128.png',
         // ROLE / YEAR LEVEL
@@ -117,12 +117,12 @@ return array(
         'email' =>'occ.brotonel.chloelou@gmail.com',
         // GALLERY — paste your WordPress Media Library image URLs.
         'gallery' => array(
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/att.OuH0AaNT6CVd8j6__FqomiqX9_Zda1qjDHrvXdhG_Kk-1.jpeg', 'caption' => 'Gallery photo 1'),
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/att.HCIviyWNGfTpXEDjYPZ3NV-O2M_pYoyEpSo6QneFHnE.jpeg', 'caption' => 'Gallery photo 2'),
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/IMG_8933-scaled-1.jpeg', 'caption' => 'Gallery photo 3'),
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/att.Nc43ahNrJpYFO25og1ggRVZ8Q0Xsed-j_mhnThsy1OE.jpeg', 'caption' => 'Gallery photo 4'),
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/att.FYqahVbPf5VmHSG8FZor8mRYOdKidDTBQltLq2LDfFc.jpeg', 'caption' => 'Gallery photo 5'),
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/att.Drr_zgnFVkcLX5eSEt3z4dMHzKBQb0x0S_by5dmUuuI.jpeg', 'caption' => 'Gallery photo 6'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/att.OuH0AaNT6CVd8j6__FqomiqX9_Zda1qjDHrvXdhG_Kk-1.jpeg', 'caption' => 'Gallery photo 1'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/att.HCIviyWNGfTpXEDjYPZ3NV-O2M_pYoyEpSo6QneFHnE.jpeg', 'caption' => 'Gallery photo 2'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/IMG_8933-scaled-1.jpeg', 'caption' => 'Gallery photo 3'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/att.Nc43ahNrJpYFO25og1ggRVZ8Q0Xsed-j_mhnThsy1OE.jpeg', 'caption' => 'Gallery photo 4'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/att.FYqahVbPf5VmHSG8FZor8mRYOdKidDTBQltLq2LDfFc.jpeg', 'caption' => 'Gallery photo 5'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/att.Drr_zgnFVkcLX5eSEt3z4dMHzKBQb0x0S_by5dmUuuI.jpeg', 'caption' => 'Gallery photo 6'),
         ),
         // FACEBOOK PROFILE URL
         'facebook' =>'https://www.facebook.com/profile.php?id=61584617532872',

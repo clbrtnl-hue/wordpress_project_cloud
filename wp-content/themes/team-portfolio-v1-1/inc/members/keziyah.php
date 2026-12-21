@@ -23,9 +23,9 @@ return array(
         'initials' =>'KL',
         // PROFILE PHOTO URL — PASTE WORDPRESS MEDIA URL
         'photo' =>'',
-        'cover_photo' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/BGGG.jpg',
+        'cover_photo' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/BGGG.jpg',
         'cover_position' => 'center 30%',
-        'cutout_photo' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/kj-Edited.png',
+        'cutout_photo' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/kj-Edited.png',
         // ROLE / YEAR LEVEL
         'role' => 'BSIT STUDENT · WRITER & PROJECT MANAGER',
         // SHORT PERSONAL TAGLINE
@@ -133,12 +133,12 @@ return array(
         'email' =>'lopez.keziyah@gmail.com',
         // GALLERY — paste your WordPress Media Library image URLs.
         'gallery' => array(
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/4ba0f113-eab0-4d63-a2dc-19c63a071e10.jpg', 'caption' => 'Gallery photo 1'),
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/k5.jpg', 'caption' => 'Gallery photo 2'),
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/k4.jpg', 'caption' => 'Gallery photo 3'),
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/k2.jpg', 'caption' => 'Gallery photo 4'),
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/k3.jpg', 'caption' => 'Gallery photo 5'),
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/k6.jpeg', 'caption' => 'Gallery photo 6'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/4ba0f113-eab0-4d63-a2dc-19c63a071e10.jpg', 'caption' => 'Gallery photo 1'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/k5.jpg', 'caption' => 'Gallery photo 2'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/k4.jpg', 'caption' => 'Gallery photo 3'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/k2.jpg', 'caption' => 'Gallery photo 4'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/k3.jpg', 'caption' => 'Gallery photo 5'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/k6.jpeg', 'caption' => 'Gallery photo 6'),
         ),
         // FACEBOOK PROFILE URL
         'facebook' =>'https://www.facebook.com/keziyah.lopezii',

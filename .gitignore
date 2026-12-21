@@ -1,8 +1,10 @@
 # WordPress config (secrets)
 wp-config.php
 
-# Uploads & cache
-wp-content/uploads/
+# Uploads & cache — keep 2026 media for Railway deploy
+wp-content/uploads/*
+!wp-content/uploads/2026/
+!wp-content/uploads/2026/**
 wp-content/cache/
 wp-content/upgrade/
 wp-content/backup*/

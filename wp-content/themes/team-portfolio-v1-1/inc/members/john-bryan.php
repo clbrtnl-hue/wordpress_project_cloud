@@ -23,9 +23,9 @@ return array(
         'initials' =>'JM',
         // PROFILE PHOTO URL — PASTE WORDPRESS MEDIA URL
         'photo' =>'',
-        'cover_photo' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/BGG3.jpg',
+        'cover_photo' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/BGG3.jpg',
         'cover_position' => 'center 30%',
-        'cutout_photo' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/64265cc4-853e-4190-94ac-8400c436b7b5.png',
+        'cutout_photo' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/64265cc4-853e-4190-94ac-8400c436b7b5.png',
         // ROLE / YEAR LEVEL
         'role' => 'BSIT STUDENT · ANALYST',
         // SHORT PERSONAL TAGLINE
@@ -205,12 +205,12 @@ return array(
         'email' =>'mandariojohnbryan@gmail.com',
         // GALLERY — paste your WordPress Media Library image URLs.
         'gallery' => array(
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/att.IMydbXueJtCo6rgnq29CMVuCGCfAlOC6yFVkoKmybyg.jpeg', 'caption' => 'Gallery photo 1'),
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/att.DrEBJgojk7izeMHLqwyZAoapb_1ofoBzcgxEM8_k2rQ-1.jpeg', 'caption' => 'Gallery photo 2'),
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/att.GO3AfS432MRfOjoaCbj37QwugaO_gVvWskITWbHb-Xs.jpeg', 'caption' => 'Gallery photo 3'),
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/att.2SmIyzE0VHoIc3ptlw6jPgxZvKJBxRf3KViUPpktQAQ.jpeg', 'caption' => 'Gallery photo 4'),
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/att.vWXjgGsWtlZo_umESQr-i86SMQ0fMubk_zdX0TiJtoM.jpeg', 'caption' => 'Gallery photo 5'),
-            array('url' => 'http://localhost/wordpress_project_cloud/wp-content/uploads/2026/12/IMG_9011.jpeg', 'caption' => 'Gallery photo 6'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/att.IMydbXueJtCo6rgnq29CMVuCGCfAlOC6yFVkoKmybyg.jpeg', 'caption' => 'Gallery photo 1'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/att.DrEBJgojk7izeMHLqwyZAoapb_1ofoBzcgxEM8_k2rQ-1.jpeg', 'caption' => 'Gallery photo 2'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/att.GO3AfS432MRfOjoaCbj37QwugaO_gVvWskITWbHb-Xs.jpeg', 'caption' => 'Gallery photo 3'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/att.2SmIyzE0VHoIc3ptlw6jPgxZvKJBxRf3KViUPpktQAQ.jpeg', 'caption' => 'Gallery photo 4'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/att.vWXjgGsWtlZo_umESQr-i86SMQ0fMubk_zdX0TiJtoM.jpeg', 'caption' => 'Gallery photo 5'),
+            array('url' => trailingslashit(wp_upload_dir()['baseurl']) . '2026/12/IMG_9011.jpeg', 'caption' => 'Gallery photo 6'),
         ),
         // FACEBOOK PROFILE URL
         'facebook' =>'https://www.facebook.com/jbmandario',
