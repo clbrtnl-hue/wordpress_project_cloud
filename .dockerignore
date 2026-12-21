@@ -1,0 +1,16 @@
+.git
+.gitignore
+wordpress-7.1.4
+wp-admin
+wp-includes
+wp-content/uploads
+wp-content/cache
+wp-content/upgrade
+wp-config.php
+*.log
+*.md
+readme.html
+license.txt
+.xmlrpc.php
+agent-tools
+.cursor

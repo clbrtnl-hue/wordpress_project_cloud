@@ -1,0 +1,58 @@
+# WordPress on Render: web service + MySQL private service
+# Docs: https://render.com/docs/deploy-wordpress
+services:
+  - type: web
+    name: wordpress-cloud
+    runtime: docker
+    plan: starter
+    region: singapore
+    branch: main
+    autoDeploy: true
+    healthCheckPath: /
+    disk:
+      name: wordpress-cloud-disk
+      mountPath: /var/www/html
+      sizeGB: 10
+    envVars:
+      - key: WORDPRESS_DB_HOST
+        fromService:
+          name: mysql-wordpress-cloud
+          type: pserv
+          property: host
+      - key: WORDPRESS_DB_NAME
+        fromService:
+          name: mysql-wordpress-cloud
+          type: pserv
+          envVarKey: MYSQL_DATABASE
+      - key: WORDPRESS_DB_USER
+        fromService:
+          name: mysql-wordpress-cloud
+          type: pserv
+          envVarKey: MYSQL_USER
+      - key: WORDPRESS_DB_PASSWORD
+        fromService:
+          name: mysql-wordpress-cloud
+          type: pserv
+          envVarKey: MYSQL_PASSWORD
+
+  - type: pserv
+    name: mysql-wordpress-cloud
+    runtime: docker
+    plan: starter
+    region: singapore
+    repo: https://github.com/render-examples/mysql.git
+    branch: master
+    autoDeploy: false
+    disk:
+      name: mysql-wordpress-cloud-disk
+      mountPath: /var/lib/mysql
+      sizeGB: 10
+    envVars:
+      - key: MYSQL_DATABASE
+        value: wordpress
+      - key: MYSQL_USER
+        value: wordpress
+      - key: MYSQL_PASSWORD
+        generateValue: true
+      - key: MYSQL_ROOT_PASSWORD
+        generateValue: true
