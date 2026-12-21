@@ -1,0 +1,25 @@
+/* Rich Wine — Dark Mode */
+
+.tp-site.tp-person-john-bryan {
+    --tp-bg: #321019;
+    --tp-bg2: #501320;
+    --tp-card: #421420;
+    --tp-card2: #701C2C;
+    --tp-text: #FFF0F3;
+    --tp-muted: #E8B4BD;
+    --tp-teal: #E8B4BD;
+    --tp-line: rgba(232, 180, 189, .25);
+}
+
+/* Light Mode */
+
+.tp-site.tp-person-john-bryan.is-light {
+    --tp-bg: #F2DDE2;
+    --tp-bg2: #E8B4BD;
+    --tp-card: #FFF9FA;
+    --tp-card2: #F1D3DA;
+    --tp-text: #501320;
+    --tp-muted: #79535D;
+    --tp-teal: #701C2C;
+    --tp-line: rgba(112, 28, 44, .20);
+}

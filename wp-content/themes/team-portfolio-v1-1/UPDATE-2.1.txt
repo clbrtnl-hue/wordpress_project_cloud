@@ -1,0 +1,6 @@
+THE CREATIVE STACK — 2.1.0
+Based on the supplied v2.0.0 theme archive. Back up your current theme and WordPress uploads/database before replacing. Copy any later local personal edits (photo, cover_photo, cutout_photo, gallery, social links, etc.) into the new member files, not the entire older PHP file.
+
+Edit inc/members/chloe.php, john-bryan.php or keziyah.php: role, services, about_paragraphs, personality, goal, soft_skills, email, etc. about_paragraphs controls the new visible About Me text; about is its fallback. The Chloe and Bryan traits and service details are suggested content and must be confirmed. Skills ratings and incomplete educational details remain as in v2.0.0; check before publishing. Group services are in inc/extra-sections.php and team summaries in inc/group-data.php.
+
+Typing repeats with type, pause, delete, repeat; use Pause typing / Resume typing. It respects reduced motion and stops updating the visible text while offscreen. Team cards no longer use fixed height. Keep the original WordPress media files; they are not embedded in this theme archive. Test on your local site after replacing, then refresh with Ctrl+F5.

@@ -1,0 +1,60 @@
+/* Burgundy palette — keziyah only. Edit these variables to change the color balance. */
+.tp-site.tp-person-keziyah {
+  --tp-bg: #29141D;
+  --tp-bg2: #3A1D29;
+  --tp-card: #482532;
+  --tp-card2: #5A3040;
+  --tp-text: #FFF0F3;
+  --tp-muted: #E8C1CB;
+  --tp-teal: #F2C6CF;
+  --tp-button: #8D3043;
+  --tp-button-hover: #A44759;
+  --tp-gradient-end: #A44759;
+  --tp-line: color-mix(in srgb, var(--tp-teal) 25%, transparent);
+  --tp-ivory: var(--tp-bg);
+  --tp-evergreen: var(--tp-text);
+  --tp-peony: var(--tp-teal);
+  --tp-blush: var(--tp-card2);
+  --tp-blue: var(--tp-teal);
+  --tp-coral: var(--tp-teal);
+  --tp-sage: var(--tp-teal);
+  --tp-gradient: linear-gradient(145deg, var(--tp-bg), var(--tp-bg2) 55%, var(--tp-gradient-end));
+  --tp-soft-gradient: linear-gradient(145deg, var(--tp-card), var(--tp-card2));
+  --tp-shadow: 0 12px 32px color-mix(in srgb, #1A0A0F 30%, transparent);
+  color-scheme: dark;
+}
+body:has(.tp-site.tp-person-keziyah) { background: #29141D !important; }
+.tp-site.tp-person-keziyah.is-light {
+  --tp-bg: #FFF5F6;
+  --tp-bg2: #F7E3E8;
+  --tp-card: #FFFAFB;
+  --tp-card2: #F4D5DE;
+  --tp-text: #501A2B;
+  --tp-muted: #70444F;
+  --tp-teal: #8B3044;
+  --tp-button: #8B3044;
+  --tp-button-hover: #701C2C;
+  --tp-gradient-end: #E8B4BD;
+  --tp-line: color-mix(in srgb, var(--tp-teal) 25%, transparent);
+  --tp-ivory: var(--tp-bg);
+  --tp-evergreen: var(--tp-text);
+  --tp-peony: var(--tp-teal);
+  --tp-blush: var(--tp-card2);
+  --tp-blue: var(--tp-teal);
+  --tp-coral: var(--tp-teal);
+  --tp-sage: var(--tp-teal);
+  --tp-gradient: linear-gradient(145deg, var(--tp-bg), var(--tp-bg2) 55%, var(--tp-gradient-end));
+  --tp-soft-gradient: linear-gradient(145deg, var(--tp-card), var(--tp-card2));
+  --tp-shadow: 0 12px 32px color-mix(in srgb, #1A0A0F 10%, transparent);
+  color-scheme: light;
+}
+body:has(.tp-site.tp-person-keziyah.is-light) { background: #FFF5F6 !important; }
+
+/* Keziyah — vertical capsule skill bars. */
+.tp-site.tp-person-keziyah .pr-chart {grid-template-columns:repeat(5,minmax(0,1fr));align-items:end;gap:clamp(7px,1.3vw,18px);}
+.tp-site.tp-person-keziyah .pr-chart-item {display:flex;flex-direction:column;align-items:center;gap:12px;}
+.tp-site.tp-person-keziyah .pr-meter {width:min(100%,66px);height:245px;border-radius:999px;overflow:hidden;}
+.tp-site.tp-person-keziyah .pr-meter-fill {position:absolute;inset:auto 0 0;height:var(--level);border-radius:999px;}
+.tp-site.tp-person-keziyah .pr-value {position:absolute;bottom:12px;left:50%;transform:translateX(-50%);color:var(--tp-text);}
+.tp-site.tp-person-keziyah .pr-meter[aria-valuenow] .pr-value {color:#fff;text-shadow:0 1px 3px #321019;}
+@media(max-width:700px){.tp-site.tp-person-keziyah .pr-meter{width:min(100%,45px);height:185px;}.tp-site.tp-person-keziyah .pr-value{font-size:11px;}}

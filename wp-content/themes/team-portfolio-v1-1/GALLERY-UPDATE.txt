@@ -1,0 +1,19 @@
+VERSION 1.9.4 — PERSONAL GALLERY AND NAVIGATION
+
+Each personal page now has six sections: Home, About Me, Education,
+Skills, Gallery and Contact. The Portfolios dropdown links to the group
+and all three member pages. The current member is marked with a check.
+
+ADD PHOTOS AND SOCIAL LINKS
+1. In WordPress, upload your photos in Media > Add New.
+2. Copy each uploaded image File URL.
+3. Open inc/members/chloe.php, john-bryan.php or keziyah.php.
+4. In the gallery array, paste each URL and replace its caption.
+   Example: array('url' => 'https://YOUR-SITE/path/photo.jpg', 'caption' => 'School activity'),
+   Remove unused entries if you want fewer than six photo slots.
+5. Fill in facebook, instagram and email. Unconfigured social icons
+   remain visible but are disabled until you supply real links.
+6. Save and refresh the browser. No new plugin is required.
+
+The group portfolio and previous member skill graphs are unchanged.
+Back up your locally edited member files before replacing the theme.

@@ -1,0 +1,51 @@
+/* Burgundy palette — john-bryan only. Edit these variables to change the color balance. */
+.tp-site.tp-person-john-bryan {
+  --tp-bg: #2B0D17;
+  --tp-bg2: #421420;
+  --tp-card: #471925;
+  --tp-card2: #612535;
+  --tp-text: #FFF0F3;
+  --tp-muted: #F0C6CE;
+  --tp-teal: #F4BEC9;
+  --tp-button: #9B3A50;
+  --tp-button-hover: #A44759;
+  --tp-gradient-end: #701C2C;
+  --tp-line: color-mix(in srgb, var(--tp-teal) 25%, transparent);
+  --tp-ivory: var(--tp-bg);
+  --tp-evergreen: var(--tp-text);
+  --tp-peony: var(--tp-teal);
+  --tp-blush: var(--tp-card2);
+  --tp-blue: var(--tp-teal);
+  --tp-coral: var(--tp-teal);
+  --tp-sage: var(--tp-teal);
+  --tp-gradient: linear-gradient(145deg, var(--tp-bg), var(--tp-bg2) 55%, var(--tp-gradient-end));
+  --tp-soft-gradient: linear-gradient(145deg, var(--tp-card), var(--tp-card2));
+  --tp-shadow: 0 12px 32px color-mix(in srgb, #1A0A0F 30%, transparent);
+  color-scheme: dark;
+}
+body:has(.tp-site.tp-person-john-bryan) { background: #2B0D17 !important; }
+.tp-site.tp-person-john-bryan.is-light {
+  --tp-bg: #F3E1E5;
+  --tp-bg2: #EAC9D1;
+  --tp-card: #FFF8FA;
+  --tp-card2: #EAC0CB;
+  --tp-text: #421420;
+  --tp-muted: #693E49;
+  --tp-teal: #701C2C;
+  --tp-button: #701C2C;
+  --tp-button-hover: #501320;
+  --tp-gradient-end: #C97E90;
+  --tp-line: color-mix(in srgb, var(--tp-teal) 25%, transparent);
+  --tp-ivory: var(--tp-bg);
+  --tp-evergreen: var(--tp-text);
+  --tp-peony: var(--tp-teal);
+  --tp-blush: var(--tp-card2);
+  --tp-blue: var(--tp-teal);
+  --tp-coral: var(--tp-teal);
+  --tp-sage: var(--tp-teal);
+  --tp-gradient: linear-gradient(145deg, var(--tp-bg), var(--tp-bg2) 55%, var(--tp-gradient-end));
+  --tp-soft-gradient: linear-gradient(145deg, var(--tp-card), var(--tp-card2));
+  --tp-shadow: 0 12px 32px color-mix(in srgb, #1A0A0F 10%, transparent);
+  color-scheme: light;
+}
+body:has(.tp-site.tp-person-john-bryan.is-light) { background: #F3E1E5 !important; }

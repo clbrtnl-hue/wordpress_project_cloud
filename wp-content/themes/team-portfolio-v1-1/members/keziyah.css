@@ -1,0 +1,25 @@
+/* Soft Burgundy — Dark Mode */
+
+.tp-site.tp-person-keziyah {
+    --tp-bg: #260F17;
+    --tp-bg2: #321019;
+    --tp-card: #421C28;
+    --tp-card2: #59303B;
+    --tp-text: #FFF0F3;
+    --tp-muted: #E8B4BD;
+    --tp-teal: #E8B4BD;
+    --tp-line: rgba(232, 180, 189, .22);
+}
+
+/* Light Mode */
+
+.tp-site.tp-person-keziyah.is-light {
+    --tp-bg: #F9F0F2;
+    --tp-bg2: #F1D3DA;
+    --tp-card: #FFF9FA;
+    --tp-card2: #F2DDE2;
+    --tp-text: #701C2C;
+    --tp-muted: #79535D;
+    --tp-teal: #A44759;
+    --tp-line: rgba(112, 28, 44, .15);
+}

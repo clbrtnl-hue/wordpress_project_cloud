@@ -1,0 +1,25 @@
+/* Deep Burgundy — Dark Mode */
+
+.tp-site.tp-person-chloe {
+    --tp-bg: #1A0A0F;
+    --tp-bg2: #260F17;
+    --tp-card: #321019;
+    --tp-card2: #421C28;
+    --tp-text: #F9F0F2;
+    --tp-muted: #CDA4AE;
+    --tp-teal: #E8B4BD;
+    --tp-line: rgba(232, 180, 189, .18);
+}
+
+/* Light Mode */
+
+.tp-site.tp-person-chloe.is-light {
+    --tp-bg: #F9F0F2;
+    --tp-bg2: #F1D3DA;
+    --tp-card: #FFFFFF;
+    --tp-card2: #E8B4BD;
+    --tp-text: #321019;
+    --tp-muted: #79535D;
+    --tp-teal: #701C2C;
+    --tp-line: rgba(112, 28, 44, .18);
+}

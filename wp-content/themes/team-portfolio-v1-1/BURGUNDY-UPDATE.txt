@@ -1,0 +1,21 @@
+THE CREATIVE STACK — BURGUNDY UPDATE v1.5.0
+
+Based on finalwow.zip. Backup your existing theme first. Replace the existing team-portfolio-v1-1 folder inside wp-content/themes with the folder from this archive. Keep your WordPress database and wp-content/uploads unchanged. Refresh with Ctrl+F5; clear any WordPress caching plugin if installed.
+
+CSS FILES
+style.css — WordPress theme header
+assets/css/portfolio.css — shared layout and component colors
+assets/css/team-cards.css — group team cards, carousel and compact contact layout
+assets/css/group-palette.css — group light/dark palette
+assets/css/members/chloe.css — Deep Burgundy
+assets/css/members/john-bryan.css — Rich Wine
+assets/css/members/keziyah.css — Soft Burgundy Rose
+
+Each palette has a default dark block and an .is-light block. Edit only the desired member file to change their colors. Group and Keziyah start in light mode; Chloe and John Bryan start dark. File modification times are used for CSS/JS cache busting.
+
+The existing 2-second carousel autoplay, navigation dots, hidden arrows and compact contact section are preserved. Reduced-motion preferences stop autoplay.
+
+Media: the original archive did not contain the WordPress uploads or database. Existing media stays in your WordPress install. Group photo paths now use the current site's uploads URL.
+The group contact link and form now use the email already displayed in the supplied site. Verify this is the intended mailbox. The form opens an email app; it does not send server-side mail.
+
+Validation: PHP lint, JavaScript syntax check, CSS parse check, and browser preview using actual shortcode HTML with WordPress helper stubs. Not tested against a live WordPress database.

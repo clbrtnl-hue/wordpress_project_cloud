@@ -1,0 +1,2131 @@
+/* 2.0 — shared editorial design, loaded after the individual palettes. */
+.tp-site { --tp-content:1250px; --tp-side:clamp(20px,4vw,36px); --tp-section-gap:clamp(45px,5vw,76px); }
+.tp-site.tp-person { --personal-width:1250px; --personal-side:var(--tp-side); --personal-section-space:var(--tp-section-gap); }
+.tp-site .tp-sr-only { position:absolute!important; width:1px!important; height:1px!important; padding:0!important; margin:-1px!important; overflow:hidden!important; clip:rect(0,0,0,0)!important; white-space:nowrap!important; border:0!important; }
+.tp-site .tp-typing { display:block; position:relative; }
+.tp-site .tp-type-visual { color:inherit; }
+.tp-site .tp-typing.is-typing .tp-type-visual::after { content:''; display:inline-block; width:2px; height:.83em; margin-left:4px; background:var(--tp-teal); vertical-align:-.05em; animation:tpCaret .8s steps(1) infinite; }
+@keyframes tpCaret {50%{opacity:0}}
+/* Clear, slightly larger reading sizes. Existing Georgia / Inter family. */
+.tp-site:is(.tp-person,.tp-group) .tp-section-head h2 { font-family:Georgia,'Times New Roman',serif!important; font-size:clamp(34px,3.5vw,52px)!important; font-weight:500!important; line-height:1.15!important; }
+.tp-site:is(.tp-person,.tp-group) .tp-section-head p {font-size:16px!important;line-height:1.8!important;}
+.tp-site:is(.tp-person,.tp-group) .tp-eyebrow,.tp-site:is(.tp-person,.tp-group) .tp-kicker {font-size:11px!important;letter-spacing:.15em!important;}
+.tp-site:is(.tp-person,.tp-group) :is(.tp-member-info,.tp-project-body,.tp-skill-card,.tp-timeline-item,.tp-about-details) p {font-size:16px!important;line-height:1.8!important;}
+.tp-site.tp-person .pr-edu-entry :is(p,li) {font-size:16px!important;line-height:1.8!important;}
+.tp-site.tp-person .pr-edu-entry h4 {font-size:16px!important;}
+.tp-site.tp-person .pr-skill-description strong {font-size:16px!important;}
+.tp-site.tp-person .pr-skill-description p {font-size:15px!important;}
+.tp-site.tp-person .pr-chart-label {font-size:14px;}
+/* Shared section edge, including About, Education, Skills and Gallery. */
+.tp-site.tp-person > main > .tp-section:is(#about,#education,#skills,#gallery,#services,#interests,#explore-members,#contact) {width:100%!important;max-width:none!important;box-sizing:border-box!important;padding-inline:var(--personal-gutter)!important;margin:0!important;}
+.tp-site.tp-person > main > .tp-section > :is(.tp-section-head,.pr-education-grid,.pr-skills-grid,.pr-gallery-grid,.pr-quote,.pr-sample,.tp-about-feature,.tp-extra-inner) {width:100%!important;max-width:var(--personal-width)!important;margin-inline:auto!important;box-sizing:border-box!important;}
+.tp-site.tp-person > main > .tp-section > .tp-section-head {padding:0!important;text-align:left!important;}
+.tp-site.tp-person #gallery .pr-gallery-grid {max-width:var(--personal-width)!important;}
+/* Personal cover image and centered introduction. */
+.tp-site.tp-person .tp-banner-home {display:flex;flex-direction:column;min-height:calc(100vh - var(--personal-header) - var(--personal-admin));min-height:calc(100svh - var(--personal-header) - var(--personal-admin));width:100%;margin:0;padding:0;background:var(--tp-bg);overflow:hidden;}
+.tp-site.tp-person .tp-banner-image {height:clamp(280px,53svh,660px);width:100%;flex:none;overflow:hidden;background:var(--tp-card2);}
+.tp-site.tp-person .tp-banner-image img {display:block;width:100%!important;height:100%!important;object-fit:cover!important;border-radius:0!important;margin:0!important;}
+.tp-site.tp-person .tp-banner-placeholder {height:100%;display:grid;place-content:center;justify-items:center;gap:12px;background:linear-gradient(135deg,#1A0A0F,#701C2C,#A44759);color:white;}
+.tp-site.tp-person .tp-banner-placeholder span {font:500 76px/1 Georgia,serif;}
+.tp-site.tp-person .tp-banner-placeholder small {color:white!important;font-size:12px;letter-spacing:.18em;}
+.tp-site.tp-person .tp-banner-content {display:flex;flex:1;flex-direction:column;align-items:center;justify-content:center;width:100%;max-width:var(--personal-width);margin:0 auto;padding:25px var(--tp-side) 30px;text-align:center;gap:12px;}
+.tp-site.tp-person .tp-banner-content h1 {font:400 clamp(48px,6vw,86px)/1.12 Georgia,'Times New Roman',serif!important;letter-spacing:-.035em!important;color:var(--tp-text)!important;margin:0!important;}
+.tp-site.tp-person .tp-banner-tagline {font:italic clamp(18px,1.6vw,24px)/1.6 Georgia,serif!important;color:var(--tp-muted)!important;margin:0!important;max-width:760px;}
+.tp-site.tp-person .tp-banner-course {font:600 11px/1.6 Inter,system-ui,sans-serif;letter-spacing:.13em;color:var(--tp-teal);margin-top:5px;}
+.tp-site.tp-person .tp-banner-course::before {content:'';display:block;width:40px;height:2px;margin:0 auto 12px;background:var(--tp-teal);}
+.tp-site.tp-person .tp-banner-scroll {display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--tp-line);border-radius:50%;color:var(--tp-teal);font-size:20px;}
+/* Group first screen fills viewport, aligned to the group content grid. */
+.tp-site.tp-group {--group-header:82px;--group-admin:0px;}
+body.admin-bar .tp-site.tp-group {--group-admin:32px;}
+.tp-site.tp-group > .tp-header {height:var(--group-header)!important;min-height:var(--group-header)!important;}
+.tp-site.tp-group > main > .tp-group-hero {min-height:calc(100vh - var(--group-header) - var(--group-admin))!important;min-height:calc(100svh - var(--group-header) - var(--group-admin))!important;height:auto!important;box-sizing:border-box!important;align-content:center!important;align-items:center!important;padding-block:clamp(38px,5vh,70px)!important;}
+.tp-site.tp-group .tp-hero-copy .tp-lead {font-size:18px!important;line-height:1.8!important;}
+.tp-site.tp-group .tp-group-hero h1 {font-family:Georgia,'Times New Roman',serif!important;}
+/* About portrait: natural organic blob, no circle or boxed picture. */
+.tp-site.tp-person > main > #about.tp-about-modern {background:var(--tp-card)!important;padding-block:0!important;overflow:hidden;}
+.tp-site.tp-person #about .tp-about-feature {display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:clamp(28px,4vw,62px);}
+.tp-site.tp-person #about .tp-about-feature.has-portrait {grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);}
+.tp-site.tp-person #about .tp-about-content {min-width:0;padding:clamp(40px,5vw,72px) 0;}
+.tp-site.tp-person #about .tp-about-content .tp-section-head {width:100%!important;max-width:none!important;text-align:left!important;padding:0!important;margin:0 0 25px!important;}
+.tp-site.tp-person #about .tp-about-content h2 {margin:10px 0 0!important;}
+.tp-site.tp-person #about .tp-about-quote {border-left:3px solid var(--tp-teal);padding:2px 0 2px 18px;margin:0 0 20px;}
+.tp-site.tp-person #about .tp-about-quote h3 {font:400 clamp(25px,2.45vw,34px)/1.4 Georgia,serif!important;color:var(--tp-teal)!important;margin:0!important;}
+.tp-site.tp-person #about .tp-about-description p {font:400 17px/1.85 Inter,system-ui,sans-serif!important;color:var(--tp-muted)!important;margin:0!important;max-width:690px;}
+.tp-site.tp-person #about .tp-about-portrait {position:relative;isolation:isolate;align-self:end;display:flex;align-items:flex-end;justify-content:center;padding-top:24px;min-width:0;width:100%;}
+.tp-site.tp-person #about .tp-portrait-blob {position:absolute;width:100%;height:92%;top:1%;left:0;fill:var(--tp-card2);opacity:.95;z-index:-1;transform:rotate(-7deg);}
+.tp-site.tp-person #about .tp-about-portrait img {display:block;width:100%!important;max-width:500px!important;max-height:540px!important;height:auto!important;object-fit:contain!important;object-position:bottom center!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;}
+/* Services and hobbies: burgundy, editorial cards; no borrowed blue/orange. */
+.tp-site.tp-person > main > #services.tp-extra-section,.tp-site.tp-person > main > #interests.tp-extra-section,.tp-site.tp-person > main > #explore-members.tp-extra-section {padding-block:var(--tp-section-gap)!important;}
+.tp-site.tp-person #services {background:var(--tp-bg2)!important;}
+.tp-site.tp-person #interests {background:var(--tp-bg)!important;}
+.tp-site.tp-person #explore-members {background:var(--tp-bg2)!important;}
+.tp-site.tp-group #services.tp-extra-section {width:100%;max-width:none!important;padding:var(--tp-section-gap) var(--tp-side)!important;background:var(--tp-bg2)!important;}
+.tp-site .tp-extra-inner {width:100%;max-width:var(--tp-content);margin:0 auto;}
+.tp-site .tp-extra-inner .tp-section-head {max-width:760px!important;margin:0 0 32px!important;padding:0!important;text-align:left!important;}
+.tp-site .tp-service-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch;}
+.tp-site .tp-service-grid.is-team,.tp-site .tp-interest-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:stretch;}
+.tp-site :is(.tp-service-card,.tp-interest-card) {min-width:0;display:flex;flex-direction:column;align-items:flex-start;padding:clamp(20px,2vw,29px);background:var(--tp-card)!important;border:1px solid var(--tp-line)!important;border-radius:17px;box-shadow:0 8px 24px rgba(26,10,15,.055);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;overflow-wrap:anywhere;}
+.tp-site .tp-service-card {border-top:3px solid var(--tp-teal)!important;}
+.tp-site .tp-feature-top {display:flex;align-items:center;justify-content:space-between;width:100%;margin-bottom:23px;}
+.tp-site .tp-feature-icon {display:grid;place-items:center;flex:none;width:47px;height:47px;border-radius:12px;background:linear-gradient(145deg,#A44759,#701C2C);color:#fff!important;box-shadow:0 4px 12px rgba(112,28,44,.12);}
+.tp-site .tp-feature-icon svg {width:24px;height:24px;}
+.tp-site .tp-feature-number {font:400 30px/1 Georgia,serif;color:var(--tp-teal);opacity:.65;}
+.tp-site .tp-feature-label {font:650 10px/1.5 Inter,system-ui,sans-serif;letter-spacing:.12em;color:var(--tp-teal);margin:0 0 8px;}
+.tp-site :is(.tp-service-card,.tp-interest-card) h3 {font:500 clamp(22px,1.8vw,27px)/1.3 Georgia,serif!important;color:var(--tp-text)!important;margin:0 0 12px!important;}
+.tp-site :is(.tp-service-card,.tp-interest-card) p {font:400 15px/1.75 Inter,system-ui,sans-serif!important;color:var(--tp-muted)!important;margin:0 0 16px!important;}
+.tp-site .tp-service-card ul {width:100%;margin:auto 0 0!important;padding:16px 0 0!important;border-top:1px solid var(--tp-line);list-style:none!important;display:grid;gap:9px;}
+.tp-site .tp-service-card li {display:flex;gap:9px;align-items:flex-start;font:500 14px/1.55 Inter,system-ui,sans-serif!important;color:var(--tp-text)!important;}
+.tp-site .tp-service-card li svg {width:16px;height:16px;flex:none;color:var(--tp-teal);margin-top:3px;}
+.tp-site .tp-extra-note {font:400 13px/1.6 Inter,system-ui,sans-serif!important;color:var(--tp-muted)!important;margin:18px 0 0!important;}
+.tp-site .tp-interest-card {position:relative;}
+.tp-site .tp-interest-card .tp-feature-icon {margin-bottom:18px;}
+.tp-site .tp-interest-card .tp-feature-label {padding:4px 9px;border-radius:999px;background:var(--tp-card2);margin-bottom:12px;}
+.tp-site .tp-interest-card p {margin-bottom:0!important;}
+.tp-site .tp-switch-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;}
+.tp-site .tp-switch-link {display:flex;align-items:center;gap:13px;padding:17px 15px;background:var(--tp-card);border:1px solid var(--tp-line);border-radius:13px;color:var(--tp-text)!important;transition:transform .25s ease,border-color .25s ease;min-width:0;}
+.tp-site .tp-switch-initials {width:40px;height:40px;flex:none;display:grid;place-items:center;background:var(--tp-card2);border-radius:10px;font:600 14px/1 Inter,system-ui,sans-serif;color:var(--tp-teal);}
+.tp-site .tp-switch-link strong {display:block;font-size:15px;line-height:1.5;overflow-wrap:anywhere;}
+.tp-site .tp-switch-link small {display:block;font-size:12px;color:var(--tp-muted)!important;line-height:1.5;}
+.tp-site .tp-switch-arrow {margin-left:auto;color:var(--tp-teal);font-size:18px;flex:none;}
+.tp-site .tp-switch-link:focus-visible {outline:2px solid var(--tp-teal);outline-offset:3px;}
+@media(hover:hover){.tp-site :is(.tp-service-card,.tp-interest-card,.tp-switch-link):hover{transform:translateY(-5px);border-color:var(--tp-teal)!important;box-shadow:0 13px 30px rgba(26,10,15,.12);}.tp-site .pr-gallery-item a:hover img{transform:scale(1.045);}}
+/* Reveal motions run only on intersection; the default state remains readable. */
+.tp-site .tp-motion-visible {animation:tpRise .75s cubic-bezier(.22,1,.36,1) var(--motion-delay,0ms) backwards;}
+@keyframes tpRise {from{opacity:0;translate:0 22px;}to{opacity:1;translate:0 0;}}
+.tp-site .tp-about-portrait.tp-motion-visible {animation-name:tpSlidePortrait;animation-duration:.95s;}
+@keyframes tpSlidePortrait {from{opacity:0;translate:28px 0;}to{opacity:1;translate:0 0;}}
+.tp-site .tp-banner-image.tp-motion-visible {animation:tpCover .9s ease backwards;}
+@keyframes tpCover {from{opacity:.45;}to{opacity:1;}}
+.tp-site.tp-person-keziyah .pr-chart-item.tp-motion-visible .pr-meter-fill {transform-origin:bottom;animation:tpGrowY 1.35s cubic-bezier(.22,1,.36,1) var(--motion-delay,0ms) backwards;}
+.tp-site.tp-person-john-bryan .pr-chart-item.tp-motion-visible .pr-meter-fill {transform-origin:left;animation:tpGrowX 1.35s cubic-bezier(.22,1,.36,1) var(--motion-delay,0ms) backwards;}
+@keyframes tpGrowY {from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes tpGrowX {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@property --tp-donut-progress {syntax:'<percentage>';inherits:false;initial-value:0%;}
+.tp-site.tp-person-chloe .pr-chart-item.tp-motion-visible .pr-meter {--tp-donut-progress:var(--level);background:conic-gradient(var(--chart-color) var(--tp-donut-progress),var(--tp-card2) 0);animation:tpDonut 1.45s ease var(--motion-delay,0ms) backwards;}
+@keyframes tpDonut {from{--tp-donut-progress:0%}to{--tp-donut-progress:var(--level)}}
+/* Navigation uses a compact mobile menu before the longer labels can overflow. */
+.tp-site.tp-person > .tp-header .tp-nav {gap:clamp(8px,1vw,17px);}
+.tp-site.tp-person > .tp-header .tp-nav a {font-size:14px!important;}
+.tp-site.tp-group > .tp-header .tp-nav {gap:clamp(10px,1.2vw,20px);}
+@media(max-width:1150px){
+ .tp-site.tp-person > .tp-header .tp-menu-toggle,.tp-site.tp-group > .tp-header .tp-menu-toggle {display:grid!important;gap:5px;padding:8px;}
+ .tp-site :is(.tp-menu-toggle) span {display:block;width:22px;height:2px;background:var(--tp-text);}
+ .tp-site:is(.tp-person,.tp-group) > .tp-header .tp-nav {display:none!important;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--tp-card)!important;padding:12px 24px;max-height:calc(100dvh - 100px);overflow-y:auto!important;border:1px solid var(--tp-line);}
+ .tp-site:is(.tp-person,.tp-group) > .tp-header .tp-nav.is-open {display:flex!important;}
+ .tp-site:is(.tp-person,.tp-group) > .tp-header .tp-nav a {padding:10px 0!important;border-bottom:1px solid var(--tp-line);}
+ .tp-site.tp-person .pr-portfolio-menu summary {justify-content:space-between;padding:12px 0;border:0;}
+ .tp-site.tp-person .pr-menu-panel {position:static;width:100%;box-shadow:none;}
+ .tp-site .tp-service-grid.is-team,.tp-site .tp-interest-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media(max-width:900px){
+ .tp-site .tp-service-grid.is-personal {grid-template-columns:repeat(2,minmax(0,1fr));}
+ .tp-site .tp-switch-grid {grid-template-columns:1fr;}
+ .tp-site.tp-person #about .tp-about-feature.has-portrait {grid-template-columns:1fr;gap:0;}
+ .tp-site.tp-person #about .tp-about-content {padding:42px 0 22px;}
+ .tp-site.tp-person #about .tp-about-portrait {max-width:380px;margin-inline:auto;}
+}
+@media(max-width:782px){body.admin-bar .tp-site.tp-group {--group-admin:46px;}}
+@media(max-width:700px){
+ .tp-site.tp-group {--group-header:72px;}
+ .tp-site.tp-person .tp-banner-image {height:clamp(240px,43svh,400px);}
+ .tp-site.tp-person .tp-banner-content h1 {font-size:clamp(40px,10vw,56px)!important;}
+ .tp-site.tp-person .tp-banner-content {padding:28px 20px;}
+ .tp-site.tp-person #about .tp-about-description p {font-size:16px!important;}
+ .tp-site .tp-service-grid.is-personal,.tp-site .tp-service-grid.is-team,.tp-site .tp-interest-grid {grid-template-columns:1fr;gap:14px;}
+ .tp-site .tp-extra-inner .tp-section-head {margin-bottom:24px!important;}
+ .tp-site.tp-person .pr-chart-label {font-size:11px;}
+}
+@media(prefers-reduced-motion:reduce){.tp-site *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}.tp-site .tp-motion-visible{opacity:1!important;translate:none!important;}html{scroll-behavior:auto;}}
+/* Final alignment: override older section-specific widths. */
+.tp-site.tp-person > main > #education.pr-education > .tp-section-head {max-width:var(--personal-width)!important;width:100%!important;margin-inline:auto!important;}
+.tp-site.tp-group {--group-gutter:max(var(--tp-side),calc((100% - var(--tp-content))/2));}
+.tp-site.tp-group > .tp-header,.tp-site.tp-group > main > .tp-group-hero {width:100%!important;max-width:none!important;margin-inline:0!important;padding-inline:var(--group-gutter)!important;}
+.tp-site.tp-group > main > .tp-section:is(#about,#team,#skills,#services,#projects,#journey,#contact) {width:100%!important;max-width:none!important;margin-inline:0!important;padding-inline:var(--group-gutter)!important;box-sizing:border-box!important;}
+.tp-site.tp-group > main > .tp-section > .tp-section-head {margin-inline:0!important;padding-inline:0!important;text-align:left!important;}
+.tp-site.tp-group #services > .tp-extra-inner {max-width:none!important;}
+/* Keep the checklist divider at a consistent position where card heights permit. */
+.tp-site .tp-service-card .tp-feature-label {min-height:15px;}
+
+/* 2.1 — looping headline, accessible facts, and flexible team cards */
+.tp-site .tp-typing {display:grid;grid-template-columns:minmax(0,1fr);}
+.tp-site .tp-typing > :is(.tp-type-visual,.tp-type-reserve) {grid-area:1/1;min-width:0;padding-inline-end:8px;}
+.tp-site .tp-type-reserve {visibility:hidden;pointer-events:none;}
+.tp-site .tp-type-toggle {display:inline-block;align-self:center;border:0;background:transparent;color:var(--tp-muted);font:500 12px/1.5 Inter,system-ui,sans-serif;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:2px 0;margin:0;}
+.tp-site .tp-type-toggle[hidden] {display:none!important;}
+.tp-site .tp-type-toggle:focus-visible,.tp-site .tp-about-email:focus-visible {outline:2px solid var(--tp-teal);outline-offset:4px;}
+.tp-site.tp-group .tp-hero-copy .tp-type-toggle {margin:0 0 10px;}
+.tp-site.tp-person #about .tp-about-description {display:grid;gap:15px;}
+.tp-site.tp-person #about .tp-about-facts {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px;}
+.tp-site.tp-person #about .tp-about-fact {display:flex;align-items:flex-start;gap:12px;min-width:0;background:var(--tp-bg2);border:1px solid var(--tp-line);border-radius:12px;padding:15px;}
+.tp-site.tp-person #about .tp-about-fact:last-child {grid-column:1/-1;}
+.tp-site.tp-person #about .tp-fact-icon {display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;border-radius:9px;color:var(--tp-teal);background:var(--tp-card2);}
+.tp-site.tp-person #about .tp-fact-icon svg {width:20px;height:20px;}
+.tp-site.tp-person #about .tp-about-fact h4 {font:600 14px/1.4 Inter,system-ui,sans-serif!important;color:var(--tp-text)!important;margin:0 0 5px!important;}
+.tp-site.tp-person #about .tp-about-fact p {font:400 15px/1.65 Inter,system-ui,sans-serif!important;color:var(--tp-muted)!important;margin:0!important;overflow-wrap:anywhere;}
+.tp-site.tp-person #about .tp-about-email {display:inline-flex;align-items:center;gap:10px;background:#701C2C;color:#fff!important;padding:12px 19px;border-radius:9px;margin-top:22px;font:600 14px/1.4 Inter,system-ui,sans-serif;text-decoration:none;transition:background .25s,transform .25s;}
+.tp-site.tp-person #about .tp-about-email:hover {background:#8B3044;transform:translateY(-3px);}
+.tp-site.tp-person #about .tp-about-portrait {align-self:center;}
+/* Keep the group profile content in normal flow. No fixed heights or overlapping text. */
+.tp-site.tp-group #team .tp-member-grid {width:100%!important;max-width:none!important;align-items:stretch!important;gap:clamp(16px,2vw,28px)!important;}
+.tp-site.tp-group #team .tp-member-card:nth-child(n) {height:auto!important;min-height:0!important;max-height:none!important;margin:0!important;border-radius:24px!important;display:flex!important;overflow:hidden!important;}
+.tp-site.tp-group #team .tp-member-link {height:auto!important;flex:1!important;min-width:0!important;display:flex!important;flex-direction:column!important;}
+.tp-site.tp-group #team .tp-member-visual {height:174px!important;flex:0 0 174px!important;padding:16px!important;}
+.tp-site.tp-group #team .tp-member-info {flex:1 1 auto!important;min-height:0!important;height:auto!important;position:static!important;gap:10px!important;padding:8px 24px 26px!important;}
+.tp-site.tp-group #team .tp-member-info .tp-eyebrow {font-size:11px!important;line-height:1.5!important;white-space:normal!important;}
+.tp-site.tp-group #team .tp-member-info h3 {font:400 clamp(23px,2vw,29px)/1.25 Georgia,serif!important;margin:0!important;min-height:0!important;overflow-wrap:anywhere;}
+.tp-site.tp-group #team .tp-member-info p {font-size:15px!important;line-height:1.65!important;max-width:none!important;min-height:0!important;overflow-wrap:anywhere;}
+.tp-site.tp-group #team .tp-member-focus {max-width:none!important;min-height:0!important;height:auto!important;margin:0!important;padding:12px 0 0!important;font-size:13px!important;line-height:1.55!important;white-space:normal!important;overflow-wrap:anywhere;}
+.tp-site.tp-group #team .tp-member-info .tp-text-link {position:static!important;margin-top:auto!important;padding-top:12px!important;white-space:normal!important;font-size:11px!important;}
+@media(max-width:900px){.tp-site.tp-group #team .tp-member-grid {grid-template-columns:repeat(2,minmax(0,1fr))!important;}.tp-site.tp-group #team .tp-member-card:last-child {grid-column:1/-1;width:min(100%,420px)!important;justify-self:center;}}
+@media(max-width:600px){.tp-site.tp-group #team .tp-member-grid {grid-template-columns:minmax(0,1fr)!important;}.tp-site.tp-group #team .tp-member-card:last-child {grid-column:auto;width:100%!important;}.tp-site.tp-person #about .tp-about-facts {grid-template-columns:minmax(0,1fr);}.tp-site.tp-person #about .tp-about-fact:last-child {grid-column:auto;}}
+@media(prefers-reduced-motion:reduce){.tp-site .tp-type-toggle {display:none!important;}.tp-site .tp-type-visual::after {animation:none!important;}}
+.tp-site .tp-avatar img[hidden],.tp-site .tp-avatar-fallback[hidden]{display:none!important;}
+.tp-site.tp-group #team .tp-avatar-fallback{color:#fff!important;font-size:38px!important;}
+.tp-site.tp-person #about .tp-about-email span{color:inherit!important;}
+@media(min-width:901px){
+ .tp-site.tp-person #about .tp-about-feature:not(.has-portrait) .tp-about-content{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);column-gap:clamp(28px,4vw,60px);align-items:start;}
+ .tp-site.tp-person #about .tp-about-feature:not(.has-portrait) .tp-about-content .tp-section-head{grid-column:1/-1;}
+ .tp-site.tp-person #about .tp-about-feature:not(.has-portrait) .tp-about-quote{grid-column:1;grid-row:2;}
+ .tp-site.tp-person #about .tp-about-feature:not(.has-portrait) .tp-about-description{grid-column:1;grid-row:3;}
+ .tp-site.tp-person #about .tp-about-feature:not(.has-portrait) .tp-about-facts{grid-column:2;grid-row:2/4;grid-template-columns:1fr;margin-top:0;}
+ .tp-site.tp-person #about .tp-about-feature:not(.has-portrait) .tp-about-email{grid-column:1;justify-self:start;}
+}
+/* ==========================================
+   FLOATING PORTRAIT ANIMATION
+   CHLOE, BRYAN & KEZIYAH
+========================================== */
+
+/* Floating picture */
+
+.tp-site.tp-person #about .tp-about-portrait img {
+    animation: portraitFloat 5s ease-in-out infinite !important;
+    will-change: translate;
+}
+
+@keyframes portraitFloat {
+
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -18px;
+    }
+
+}
+
+
+/* ==========================================
+   ANIMATED FREEFORM BLOB BACKGROUND
+========================================== */
+
+.tp-site.tp-person #about .tp-portrait-blob,
+.tp-site.tp-person #about .tp-portrait-circle {
+    animation: blobFloat 8s ease-in-out infinite !important;
+    transform-origin: center;
+}
+
+@keyframes blobFloat {
+
+    0%, 100% {
+        rotate: 0deg;
+        scale: 1;
+    }
+
+    50% {
+        rotate: 8deg;
+        scale: 1.06;
+    }
+
+}
+
+
+/* Pause animation when hovered */
+
+.tp-site.tp-person #about .tp-about-portrait:hover img,
+.tp-site.tp-person #about .tp-about-portrait:hover .tp-portrait-blob,
+.tp-site.tp-person #about .tp-about-portrait:hover .tp-portrait-circle {
+    animation-play-state: paused !important;
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .tp-site.tp-person #about .tp-about-portrait img,
+    .tp-site.tp-person #about .tp-portrait-blob,
+    .tp-site.tp-person #about .tp-portrait-circle {
+        animation: none !important;
+    }
+
+}
+
+/* ==========================================
+   GALLERY LIGHTBOX DESIGN
+========================================== */
+
+.tp-gallery-lightbox {
+    position: fixed;
+    inset: 0;
+
+    width: fit-content;
+    max-width: 90vw;
+    max-height: 92vh;
+
+    margin: auto;
+    padding: 0;
+
+    background: transparent;
+    border: none;
+    overflow: visible;
+
+    color: #F9F0F2;
+}
+
+/* Dark Burgundy overlay */
+
+.tp-gallery-lightbox::backdrop {
+    background: rgba(26, 10, 15, .94);
+    backdrop-filter: blur(6px);
+}
+
+/* Enlarged picture */
+
+.tp-lightbox-image {
+    display: block;
+
+    width: auto;
+    height: auto;
+
+    max-width: 88vw;
+    max-height: 78vh;
+
+    object-fit: contain;
+
+    border-radius: 12px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .35);
+}
+
+/* Close button */
+
+.tp-lightbox-close {
+    position: absolute;
+
+    top: 12px;
+    right: 12px;
+
+    width: 42px;
+    height: 42px;
+
+    display: grid;
+    place-items: center;
+
+    padding: 0;
+
+    background: #701C2C;
+    color: #FFFFFF;
+
+    border: 1px solid #A44759;
+    border-radius: 50%;
+
+    font-size: 30px;
+    line-height: 1;
+
+    cursor: pointer;
+    z-index: 10;
+
+    transition: background .25s ease,
+                transform .25s ease;
+}
+
+.tp-lightbox-close:hover {
+    background: #A44759;
+    transform: rotate(90deg);
+}
+
+/* Picture caption */
+
+.tp-lightbox-caption {
+    font-family: Inter, system-ui, sans-serif;
+
+    font-size: 14px;
+    text-align: center;
+
+    color: #E8B4BD;
+
+    margin: 15px 0 0;
+}
+
+/* Opening animation */
+
+.tp-gallery-lightbox[open] {
+    animation: tpLightboxOpen .35s ease both;
+}
+
+@keyframes tpLightboxOpen {
+    from {
+        opacity: 0;
+        transform: scale(.92);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Gallery cursor */
+
+.pr-gallery-item a {
+    cursor: zoom-in;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    .tp-lightbox-image {
+        max-width: 90vw;
+        max-height: 75vh;
+    }
+
+    .tp-lightbox-close {
+        width: 36px;
+        height: 36px;
+        font-size: 25px;
+    }
+
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .tp-gallery-lightbox[open] {
+        animation: none;
+    }
+
+    .tp-lightbox-close {
+        transition: none;
+    }
+
+}
+/* ==========================================
+   BEYOND MY PORTFOLIO
+   TEAM MEMBER NAVIGATION CARDS
+========================================== */
+
+.tp-site.tp-person #explore-members .tp-switch-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 20px !important;
+}
+
+
+/* ==========================================
+   CARD DESIGN
+========================================== */
+
+.tp-site.tp-person #explore-members .tp-switch-link {
+    position: relative;
+    display: flex !important;
+    flex-direction: column !important;
+
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    gap: 15px !important;
+    padding: 25px 20px 20px !important;
+
+    background: var(--tp-card);
+    border: 1px solid var(--tp-line);
+    border-radius: 18px !important;
+
+    text-align: center !important;
+    text-decoration: none !important;
+
+    min-width: 0;
+
+    transition:
+        transform .35s ease,
+        border-color .35s ease,
+        box-shadow .35s ease !important;
+}
+
+
+/* ==========================================
+   CIRCULAR PROFILE PICTURES
+========================================== */
+
+.tp-site.tp-person #explore-members .tp-switch-avatar {
+    position: relative;
+    display: grid !important;
+    place-items: center;
+
+    width: 85px !important;
+    height: 85px !important;
+
+    min-width: 85px !important;
+    max-width: 85px !important;
+
+    border-radius: 50% !important;
+    overflow: hidden !important;
+
+    border: 2px solid var(--tp-line) !important;
+    box-shadow: none !important;
+
+    margin: 0 !important;
+}
+
+.tp-site.tp-person #explore-members .tp-switch-avatar img {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+
+    object-fit: cover !important;
+    object-position: center 25%;
+
+    border-radius: 50% !important;
+
+    transition: transform .4s ease;
+}
+
+.tp-site.tp-person #explore-members .tp-switch-avatar > span {
+    font-size: 24px !important;
+}
+
+.tp-site.tp-person #explore-members .tp-switch-avatar small {
+    display: none !important;
+}
+
+
+/* ==========================================
+   MEMBER NAME AND ROLE
+========================================== */
+
+.tp-site.tp-person #explore-members .tp-switch-info {
+    width: 100%;
+    text-align: center;
+}
+
+.tp-site.tp-person #explore-members .tp-switch-info strong {
+    display: block;
+
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-size: 25px !important;
+    font-weight: 400 !important;
+
+    line-height: 1.3 !important;
+    color: var(--tp-text) !important;
+
+    margin-bottom: 7px;
+}
+
+.tp-site.tp-person #explore-members .tp-switch-info small {
+    display: block;
+
+    font-family: Inter, system-ui, sans-serif;
+    font-size: 13px !important;
+
+    color: var(--tp-muted) !important;
+    line-height: 1.6;
+}
+
+
+/* ==========================================
+   VIEW PORTFOLIO LINK
+========================================== */
+
+.tp-site.tp-person #explore-members .tp-switch-action {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+    width: 100%;
+
+    padding-top: 16px;
+    margin-top: auto;
+
+    border-top: 1px solid var(--tp-line);
+
+    color: var(--tp-teal);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.tp-site.tp-person #explore-members .tp-switch-arrow {
+    display: inline-block;
+
+    margin: 0 !important;
+
+    font-size: 17px !important;
+
+    transition: transform .3s ease;
+}
+
+
+/* ==========================================
+   SPECIAL GROUP PORTFOLIO CARD
+========================================== */
+
+.tp-site.tp-person #explore-members .tp-switch-group {
+    background: linear-gradient(
+        145deg,
+        #A44759,
+        #701C2C,
+        #501A2B
+    ) !important;
+
+    border-color: rgba(232, 180, 189, .25);
+}
+
+.tp-site.tp-person #explore-members .tp-switch-group-icon {
+    display: grid;
+    place-items: center;
+
+    width: 85px;
+    height: 85px;
+
+    background: rgba(255, 255, 255, .12);
+
+    border: 1px solid rgba(255, 255, 255, .25);
+    border-radius: 50%;
+
+    color: #FFFFFF;
+}
+
+.tp-site.tp-person #explore-members .tp-switch-group-icon svg {
+    width: 36px;
+    height: 36px;
+}
+
+.tp-site.tp-person #explore-members .tp-switch-group strong {
+    color: #FFFFFF !important;
+}
+
+.tp-site.tp-person #explore-members .tp-switch-group small {
+    color: #F1D3DA !important;
+}
+
+.tp-site.tp-person #explore-members .tp-switch-group .tp-switch-action,
+.tp-site.tp-person #explore-members .tp-switch-group .tp-switch-arrow {
+    color: #FFFFFF !important;
+    border-color: rgba(255, 255, 255, .20);
+}
+
+
+/* ==========================================
+   SMOOTH HOVER ANIMATIONS
+========================================== */
+
+@media (hover: hover) {
+
+    .tp-site.tp-person #explore-members .tp-switch-link:hover {
+        transform: translateY(-6px) !important;
+
+        border-color: var(--tp-teal) !important;
+
+        box-shadow:
+            0 15px 30px rgba(112, 28, 44, .12);
+    }
+
+    .tp-site.tp-person #explore-members .tp-switch-link:hover img {
+        transform: scale(1.1);
+    }
+
+    .tp-site.tp-person #explore-members .tp-switch-link:hover .tp-switch-arrow {
+        transform: translate(3px, -3px);
+    }
+
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 800px) {
+
+    .tp-site.tp-person #explore-members .tp-switch-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .tp-site.tp-person #explore-members .tp-switch-group {
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .tp-site.tp-person #explore-members .tp-switch-grid {
+        grid-template-columns: 1fr;
+        gap: 14px !important;
+    }
+
+    .tp-site.tp-person #explore-members .tp-switch-link {
+        padding: 20px !important;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .tp-site.tp-person #explore-members .tp-switch-link,
+    .tp-site.tp-person #explore-members .tp-switch-link img,
+    .tp-site.tp-person #explore-members .tp-switch-arrow {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+    }
+
+}
+/* ==========================================
+   STICKY NAVIGATION + ACTIVE SECTION
+========================================== */
+
+/* Allow sticky navigation to work */
+
+.tp-site:is(.tp-person, .tp-group) {
+    overflow: visible !important;
+    overflow-x: clip !important;
+
+    --tp-sticky-top: 0px;
+    --tp-scroll-offset: 90px;
+}
+
+
+/* ==========================================
+   STICKY NAVIGATION BAR
+========================================== */
+
+.tp-site:is(.tp-person, .tp-group) > .tp-header {
+    position: sticky !important;
+    top: var(--tp-sticky-top) !important;
+
+    z-index: 90 !important;
+
+    background: var(--tp-bg) !important;
+
+    border-bottom: 1px solid var(--tp-line);
+
+    transition:
+        background .35s ease,
+        box-shadow .35s ease;
+}
+
+
+/* Navigation appearance while scrolling */
+
+.tp-site > .tp-header.is-scrolled {
+
+    background: color-mix(
+        in srgb,
+        var(--tp-bg) 92%,
+        transparent
+    ) !important;
+
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    box-shadow: 0 5px 25px rgba(26, 10, 15, .08);
+}
+
+
+/* ==========================================
+   NAVIGATION LINK ANIMATION
+========================================== */
+
+.tp-site .tp-nav > a {
+    position: relative;
+
+    transition: color .3s ease !important;
+}
+
+
+/* Animated underline */
+
+.tp-site .tp-nav > a::after {
+    content: "";
+
+    position: absolute;
+    bottom: -7px;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: var(--tp-teal);
+    border-radius: 10px;
+
+    transform: scaleX(0);
+    transform-origin: center;
+
+    opacity: 0;
+
+    transition:
+        transform .35s ease,
+        opacity .35s ease;
+}
+
+
+/* Current section */
+
+.tp-site .tp-nav > a.is-active {
+
+    color: var(--tp-teal) !important;
+
+}
+
+
+/* Show underline on current section or hover */
+
+.tp-site .tp-nav > a.is-active::after,
+.tp-site .tp-nav > a:hover::after,
+.tp-site .tp-nav > a:focus-visible::after {
+
+    transform: scaleX(1);
+    opacity: 1;
+
+}
+
+
+/* ==========================================
+   SMOOTH SCROLLING
+========================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Prevent the header from covering headings */
+
+.tp-site main > section[id] {
+    scroll-margin-top: var(--tp-scroll-offset) !important;
+}
+
+
+/* ==========================================
+   WORDPRESS ADMIN TOOLBAR
+========================================== */
+
+body.admin-bar .tp-site {
+    --tp-sticky-top: 32px;
+}
+
+@media (max-width: 782px) {
+
+    body.admin-bar .tp-site {
+        --tp-sticky-top: 46px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    body.admin-bar .tp-site {
+        --tp-sticky-top: 0px;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE NAVIGATION
+========================================== */
+
+@media (max-width: 1150px) {
+
+    .tp-site .tp-nav > a::after {
+        bottom: 3px;
+        width: 35px;
+        transform-origin: left;
+    }
+
+}
+
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .tp-site > .tp-header,
+    .tp-site .tp-nav > a,
+    .tp-site .tp-nav > a::after {
+        transition: none !important;
+    }
+
+}
+/* ==========================================
+   FINAL FIX — PERMANENT FIXED NAVIGATION
+========================================== */
+
+.tp-site:is(.tp-person, .tp-group) {
+    --fixed-nav-height: 76px;
+    --fixed-nav-top: 0px;
+
+    overflow: visible !important;
+    overflow-x: clip !important;
+
+    /* Reserve space for the navigation */
+    padding-top: var(--fixed-nav-height) !important;
+}
+
+/* GROUP NAVIGATION HEIGHT */
+
+.tp-site.tp-group {
+    --fixed-nav-height: 82px;
+}
+
+/* FIX NAVIGATION AT THE TOP */
+
+.tp-site:is(.tp-person, .tp-group) > .tp-header {
+    position: fixed !important;
+
+    top: var(--fixed-nav-top) !important;
+    left: 0 !important;
+    right: 0 !important;
+
+    width: 100% !important;
+    max-width: none !important;
+
+    height: var(--fixed-nav-height) !important;
+    min-height: var(--fixed-nav-height) !important;
+
+    margin: 0 !important;
+    box-sizing: border-box !important;
+
+    z-index: 95 !important;
+
+    opacity: 1 !important;
+    visibility: visible !important;
+
+    transform: none !important;
+    translate: none !important;
+
+    background: var(--tp-bg) !important;
+    border-bottom: 1px solid var(--tp-line);
+
+    transition:
+        background .3s ease,
+        box-shadow .3s ease;
+}
+
+
+/* GLASS EFFECT WHILE SCROLLING */
+
+.tp-site:is(.tp-person, .tp-group) > .tp-header.is-scrolled {
+    background: color-mix(
+        in srgb,
+        var(--tp-bg) 94%,
+        transparent
+    ) !important;
+
+    backdrop-filter: blur(16px);
+
+    box-shadow: 0 5px 25px rgba(26, 10, 15, .10);
+}
+
+
+/* ACTIVE NAVIGATION LINK */
+
+.tp-site .tp-nav > a {
+    position: relative;
+    transition: color .3s ease;
+}
+
+.tp-site .tp-nav > a.is-active {
+    color: var(--tp-teal) !important;
+    font-weight: 700 !important;
+}
+
+
+/* ANIMATED UNDERLINE */
+
+.tp-site .tp-nav > a::after {
+    content: "";
+
+    position: absolute;
+    bottom: -7px;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: var(--tp-teal);
+    border-radius: 10px;
+
+    transform: scaleX(0);
+    transform-origin: left;
+
+    transition: transform .35s ease;
+}
+
+.tp-site .tp-nav > a.is-active::after,
+.tp-site .tp-nav > a:hover::after {
+    transform: scaleX(1);
+}
+
+
+/* PREVENT COVERED SECTION HEADINGS */
+
+html:has(.tp-site) {
+    scroll-padding-top: 0 !important;
+}
+
+.tp-site main > section[id] {
+    scroll-margin-top: var(
+        --tp-scroll-offset,
+        calc(var(--fixed-nav-height) + 18px)
+    ) !important;
+}
+
+
+/* WORDPRESS ADMIN TOOLBAR */
+
+body.admin-bar .tp-site {
+    --fixed-nav-top: 32px;
+}
+
+@media (max-width: 782px) {
+    body.admin-bar .tp-site {
+        --fixed-nav-top: 46px;
+    }
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+    .tp-site:is(.tp-person, .tp-group) {
+        --fixed-nav-height: 70px;
+    }
+
+    .tp-site .tp-nav > a::after {
+        bottom: 2px;
+        width: 35px;
+    }
+}
+
+@media (max-width: 600px) {
+    body.admin-bar .tp-site {
+        --fixed-nav-top: 0px;
+    }
+}
+
+
+/* KEEP PROJECT MODALS ABOVE NAVIGATION */
+
+.tp-site .tp-modal.is-open {
+    z-index: 9999 !important;
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .tp-site > .tp-header,
+    .tp-site .tp-nav > a::after {
+        transition: none !important;
+    }
+}
+/* ==================================================
+   THE CREATIVE STACK
+   ANIMATED TEAM SHOWCASE
+================================================== */
+
+
+/* ==========================================
+   01. GROUP HERO ALIGNMENT
+========================================== */
+
+.tp-site.tp-group > main > .tp-group-hero {
+
+    grid-template-columns:
+        minmax(0, 1.2fr)
+        minmax(0, 1fr) !important;
+
+    gap: clamp(25px, 4vw, 60px) !important;
+
+    align-items: center !important;
+}
+
+.tp-site.tp-group .tp-group-hero .tp-hero-copy {
+    width: 100%;
+    max-width: none !important;
+    min-width: 0;
+}
+
+
+/* Fix oversized and broken heading lines */
+
+.tp-site.tp-group .tp-group-hero h1 {
+
+    font-family: Georgia, "Times New Roman", serif !important;
+
+    font-size: clamp(42px, 4vw, 70px) !important;
+
+    line-height: 1.12 !important;
+    letter-spacing: -0.045em !important;
+
+    max-width: none !important;
+}
+
+
+/* ==========================================
+   02. TEAM SHOWCASE CONTAINER
+========================================== */
+
+.tp-site.tp-group .tp-team-showcase {
+
+    position: relative;
+
+    display: flex !important;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: auto !important;
+
+    min-width: 0;
+
+    transform: none !important;
+
+    padding: 15px 0;
+
+    overflow: visible !important;
+}
+
+
+/* ==========================================
+   03. OVERLAPPING PROFILE ARRANGEMENT
+========================================== */
+
+.tp-site.tp-group .tp-showcase-stage {
+
+    position: relative;
+
+    width: 100%;
+    max-width: 530px;
+
+    aspect-ratio: 1.38 / 1;
+
+    isolation: isolate;
+}
+
+
+/* Soft Burgundy accent behind the cards */
+
+.tp-site.tp-group .tp-showcase-stage::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 8% 2% 10%;
+
+    background: var(--tp-card2);
+
+    border-radius:
+        58% 42% 63% 37% /
+        38% 61% 39% 62%;
+
+    opacity: .4;
+
+    filter: blur(15px);
+
+    z-index: -1;
+}
+
+
+/* ==========================================
+   04. SHARED PROFILE CARD DESIGN
+========================================== */
+
+.tp-site.tp-group .tp-showcase-card {
+
+    position: absolute;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 36%;
+
+    padding: 9px;
+
+    background: var(--tp-card) !important;
+
+    border: 1px solid var(--tp-line);
+    border-radius: 16px;
+
+    box-sizing: border-box;
+
+    text-decoration: none !important;
+
+    box-shadow:
+        0 15px 35px rgba(26, 10, 15, .15);
+
+    transition:
+        box-shadow .35s ease,
+        border-color .35s ease;
+
+    animation:
+        tpShowcaseFloat 6s ease-in-out infinite;
+
+}
+
+
+/* ==========================================
+   05. CHLOE — LEFT CARD
+========================================== */
+
+.tp-site.tp-group .tp-showcase-chloe {
+
+    left: 1%;
+    top: 14%;
+
+    transform: rotate(-9deg);
+
+    z-index: 1;
+
+    animation-delay: -1s;
+}
+
+
+/* ==========================================
+   06. BRYAN — RIGHT CARD
+========================================== */
+
+.tp-site.tp-group .tp-showcase-john-bryan {
+
+    right: 1%;
+    top: 14%;
+
+    transform: rotate(9deg);
+
+    z-index: 1;
+
+    animation-delay: -3s;
+}
+
+
+/* ==========================================
+   07. KEZIYAH — CENTER CARD
+========================================== */
+
+.tp-site.tp-group .tp-showcase-keziyah {
+
+    left: 31%;
+    top: 3%;
+
+    width: 38%;
+
+    transform: rotate(0deg);
+
+    z-index: 3;
+
+    animation-delay: -2s;
+}
+
+
+/* ==========================================
+   08. PROFILE PICTURES
+========================================== */
+
+.tp-site.tp-group .tp-showcase-card .tp-showcase-photo {
+
+    position: relative;
+
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+
+    width: 100% !important;
+    height: auto !important;
+
+    aspect-ratio: 4 / 5;
+
+    max-width: none !important;
+
+    border-radius: 10px !important;
+
+    border: none !important;
+    box-shadow: none !important;
+
+    background: var(--tp-card2);
+
+    overflow: hidden !important;
+}
+
+
+/* Actual photos */
+
+.tp-site.tp-group .tp-showcase-photo img {
+
+    display: block;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    position: absolute;
+    inset: 0;
+
+    object-fit: cover !important;
+    object-position: center 25% !important;
+
+    border-radius: 10px !important;
+
+    margin: 0 !important;
+
+    transition: transform .5s ease;
+}
+
+
+/* Hide the add photo label */
+
+.tp-site.tp-group .tp-showcase-photo small {
+    display: none !important;
+}
+
+
+/* ==========================================
+   09. MEMBER NAMES AND ROLES
+========================================== */
+
+.tp-site.tp-group .tp-showcase-info {
+
+    text-align: center;
+
+    padding: 13px 3px 7px;
+}
+
+.tp-site.tp-group .tp-showcase-info h3 {
+
+    font-family: Georgia, "Times New Roman", serif !important;
+
+    font-size: clamp(17px, 1.6vw, 24px) !important;
+
+    font-weight: 500 !important;
+
+    line-height: 1.25;
+
+    color: var(--tp-text) !important;
+
+    margin: 0 0 6px !important;
+}
+
+.tp-site.tp-group .tp-showcase-info p {
+
+    font-family: Inter, system-ui, sans-serif !important;
+
+    font-size: clamp(10px, .9vw, 12px) !important;
+
+    font-weight: 500;
+
+    line-height: 1.5;
+
+    color: var(--tp-muted) !important;
+
+    margin: 0 !important;
+
+    min-height: 3em;
+}
+
+
+/* ==========================================
+   10. TEAM NAME AND TAGLINE
+========================================== */
+
+.tp-site.tp-group .tp-showcase-caption {
+
+    width: 100%;
+
+    text-align: center;
+
+    margin-top: 8px;
+}
+
+.tp-site.tp-group .tp-showcase-caption > span {
+
+    font-family: Inter, system-ui, sans-serif;
+
+    font-size: 10px;
+
+    font-weight: 600;
+    letter-spacing: 2px;
+
+    color: var(--tp-teal);
+}
+
+.tp-site.tp-group .tp-showcase-caption h2 {
+
+    font-family: Georgia, "Times New Roman", serif !important;
+
+    font-size: clamp(28px, 3vw, 40px) !important;
+
+    font-weight: 400 !important;
+
+    color: var(--tp-text) !important;
+
+    margin: 10px 0 !important;
+}
+
+.tp-site.tp-group .tp-showcase-caption p {
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 16px !important;
+
+    font-style: italic;
+
+    color: var(--tp-muted) !important;
+
+    margin: 0 !important;
+}
+
+
+/* ==========================================
+   11. CONTINUOUS FLOATING ANIMATION
+========================================== */
+
+@keyframes tpShowcaseFloat {
+
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -13px;
+    }
+
+}
+
+
+/* ==========================================
+   12. HOVER ANIMATION
+========================================== */
+
+@media (hover: hover) {
+
+    .tp-site.tp-group .tp-showcase-card:hover {
+
+        z-index: 10;
+
+        border-color: var(--tp-teal);
+
+        box-shadow:
+            0 22px 45px rgba(112, 28, 44, .23);
+
+        animation-play-state: paused;
+
+    }
+
+    .tp-site.tp-group .tp-showcase-card:hover img {
+
+        transform: scale(1.07);
+
+    }
+
+}
+
+.tp-site.tp-group .tp-showcase-card:focus-visible {
+
+    z-index: 10;
+
+    outline: 3px solid var(--tp-teal);
+    outline-offset: 4px;
+
+    animation-play-state: paused;
+}
+
+
+/* ==========================================
+   13. TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .tp-site.tp-group > main > .tp-group-hero {
+
+        grid-template-columns: minmax(0, 1fr) !important;
+
+        gap: 35px !important;
+
+    }
+
+    .tp-site.tp-group .tp-team-showcase {
+
+        max-width: 520px;
+
+        margin: 0 auto;
+
+    }
+
+    .tp-site.tp-group .tp-group-hero h1 {
+
+        font-size: clamp(40px, 6.5vw, 65px) !important;
+
+    }
+
+}
+
+
+/* ==========================================
+   14. MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .tp-site.tp-group .tp-showcase-stage {
+
+        max-width: 360px;
+
+        aspect-ratio: 1.25 / 1;
+
+    }
+
+    .tp-site.tp-group .tp-showcase-card {
+
+        padding: 5px;
+
+        border-radius: 10px;
+
+    }
+
+    .tp-site.tp-group .tp-showcase-info {
+
+        padding: 8px 2px 4px;
+
+    }
+
+    .tp-site.tp-group .tp-showcase-info h3 {
+
+        font-size: 16px !important;
+
+    }
+
+    .tp-site.tp-group .tp-showcase-info p {
+
+        font-size: 10px !important;
+
+    }
+
+    .tp-site.tp-group .tp-showcase-caption h2 {
+
+        font-size: 29px !important;
+
+    }
+
+}
+
+
+/* ==========================================
+   15. REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .tp-site.tp-group .tp-showcase-card {
+
+        animation: none !important;
+
+        translate: none !important;
+
+    }
+
+    .tp-site.tp-group .tp-showcase-photo img {
+
+        transition: none !important;
+
+    }
+
+}
+/* ==========================================
+   FIX GROUP HOMEPAGE — SIDE BY SIDE LAYOUT
+========================================== */
+
+.tp-site.tp-group > main > .tp-group-hero {
+
+    display: grid !important;
+
+    grid-template-columns:
+        minmax(0, 1.1fr)
+        minmax(0, 1fr) !important;
+
+    grid-template-rows: auto !important;
+
+    align-items: center !important;
+    align-content: center !important;
+
+    gap: 45px !important;
+
+    min-height: calc(
+        100svh - var(--fixed-nav-height, 82px)
+    ) !important;
+
+    padding-top: 45px !important;
+    padding-bottom: 45px !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* LEFT SIDE — TEXT */
+
+.tp-site.tp-group .tp-group-hero > .tp-hero-copy {
+
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+
+    width: 100% !important;
+    max-width: none !important;
+
+    margin: 0 !important;
+
+    align-self: center !important;
+}
+
+
+/* RIGHT SIDE — PROFILE CARDS */
+
+.tp-site.tp-group .tp-group-hero > .tp-team-showcase {
+
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+    align-self: center !important;
+
+    width: 100% !important;
+    max-width: 550px !important;
+
+    height: auto !important;
+
+    margin: 0 auto !important;
+    padding: 0 !important;
+
+    transform: none !important;
+
+    overflow: visible !important;
+}
+
+
+/* PROFILE CARD SIZE AND SPACING */
+
+.tp-site.tp-group .tp-showcase-stage {
+
+    width: 100% !important;
+    max-width: 530px !important;
+
+    aspect-ratio: 1.2 / 1 !important;
+
+    margin: 0 auto !important;
+}
+
+
+/* TEAM NAME BELOW THE CARDS */
+
+.tp-site.tp-group .tp-showcase-caption {
+
+    margin-top: 20px !important;
+    text-align: center !important;
+}
+
+
+/* BETTER HEADING SIZE */
+
+.tp-site.tp-group .tp-group-hero h1 {
+
+    font-size: clamp(38px, 3.5vw, 66px) !important;
+
+    line-height: 1.12 !important;
+
+    margin: 20px 0 !important;
+}
+
+
+/* REMOVE EXCESSIVE SPACING */
+
+.tp-site.tp-group .tp-hero-meta {
+    margin-top: 35px !important;
+}
+
+.tp-site.tp-group .tp-actions {
+    margin-top: 24px !important;
+}
+
+
+/* ==========================================
+   TABLET AND MOBILE ONLY
+========================================== */
+
+@media (max-width: 800px) {
+
+    .tp-site.tp-group > main > .tp-group-hero {
+
+        grid-template-columns: 1fr !important;
+
+        gap: 40px !important;
+
+        padding-top: 40px !important;
+        padding-bottom: 40px !important;
+    }
+
+    .tp-site.tp-group .tp-group-hero > .tp-hero-copy {
+
+        grid-column: 1 !important;
+        grid-row: 1 !important;
+    }
+
+    .tp-site.tp-group .tp-group-hero > .tp-team-showcase {
+
+        grid-column: 1 !important;
+        grid-row: 2 !important;
+
+        max-width: 450px !important;
+    }
+
+    .tp-site.tp-group .tp-group-hero h1 {
+
+        font-size: clamp(36px, 7vw, 55px) !important;
+    }
+
+
+/* ==========================================
+   GROUP HERO — LARGE TEXT & WIDER PHOTOS
+========================================== */
+
+/* Balance the left and right sides */
+
+.tp-site.tp-group .tp-group-hero {
+    display: grid !important;
+
+    grid-template-columns:
+        minmax(0, 0.95fr)
+        minmax(0, 1.05fr) !important;
+
+    align-items: center !important;
+    align-content: center !important;
+
+    gap: 45px !important;
+}
+
+
+/* ==========================================
+   LEFT SIDE — RETAIN LARGE HEADING
+========================================== */
+
+.tp-site.tp-group .tp-hero-copy {
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+}
+
+.tp-site.tp-group .tp-group-hero h1 {
+    font-size: clamp(56px, 5vw, 96px) !important;
+
+    font-family: Georgia, "Times New Roman", serif !important;
+
+    line-height: 1.08 !important;
+    letter-spacing: -0.045em !important;
+
+    max-width: 11ch !important;
+
+    margin: 24px 0 !important;
+}
+
+/* Description */
+
+.tp-site.tp-group .tp-hero-copy > p {
+    font-size: 17px !important;
+    line-height: 1.85 !important;
+    max-width: 600px !important;
+}
+
+
+/* ==========================================
+   RIGHT SIDE — WIDER PROFILE SHOWCASE
+========================================== */
+
+.tp-site.tp-group .tp-group-hero .tp-team-showcase {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+
+    width: 100% !important;
+    max-width: 680px !important;
+
+    margin: 0 auto !important;
+
+    align-self: center !important;
+
+    padding: 0 !important;
+
+    overflow: visible !important;
+}
+
+/* Wider arrangement */
+
+.tp-site.tp-group .tp-showcase-stage {
+    width: 100% !important;
+    max-width: 650px !important;
+
+    aspect-ratio: 1.2 / 1 !important;
+
+    margin: 0 auto !important;
+}
+
+
+/* ==========================================
+   BIGGER PROFILE CARDS
+========================================== */
+
+.tp-site.tp-group .tp-showcase-card {
+    width: 36% !important;
+
+    padding: 10px !important;
+    border-radius: 18px !important;
+}
+
+/* Chloe — left */
+
+.tp-site.tp-group .tp-showcase-chloe {
+    left: 0 !important;
+    top: 14% !important;
+
+    transform: rotate(-9deg);
+}
+
+/* Bryan — right */
+
+.tp-site.tp-group .tp-showcase-john-bryan {
+    right: 0 !important;
+    top: 14% !important;
+
+    transform: rotate(9deg);
+}
+
+/* Keziyah — center */
+
+.tp-site.tp-group .tp-showcase-keziyah {
+    width: 38% !important;
+
+    left: 31% !important;
+    top: 3% !important;
+
+    z-index: 3;
+}
+
+
+/* ==========================================
+   LARGER PROFILE PICTURES
+========================================== */
+
+.tp-site.tp-group .tp-showcase-card .tp-showcase-photo {
+    width: 100% !important;
+    height: auto !important;
+
+    aspect-ratio: 4 / 5 !important;
+
+    border-radius: 12px !important;
+}
+
+.tp-site.tp-group .tp-showcase-photo img {
+    width: 100% !important;
+    height: 100% !important;
+
+    object-fit: cover !important;
+    object-position: center 25% !important;
+}
+
+
+/* MEMBER NAMES */
+
+.tp-site.tp-group .tp-showcase-info h3 {
+    font-size: clamp(20px, 1.6vw, 27px) !important;
+}
+
+.tp-site.tp-group .tp-showcase-info p {
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+}
+
+
+/* TEAM CAPTION */
+
+.tp-site.tp-group .tp-showcase-caption {
+    margin-top: 18px !important;
+}
+
+.tp-site.tp-group .tp-showcase-caption h2 {
+    font-size: clamp(30px, 3vw, 44px) !important;
+}
+
+
+/* ==========================================
+   TABLET AND MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 800px) {
+
+    .tp-site.tp-group .tp-group-hero {
+        grid-template-columns: 1fr !important;
+        gap: 40px !important;
+    }
+
+    .tp-site.tp-group .tp-group-hero h1 {
+        font-size: clamp(42px, 8vw, 65px) !important;
+        max-width: none !important;
+    }
+
+    .tp-site.tp-group .tp-group-hero .tp-team-showcase {
+        grid-column: 1 !important;
+        grid-row: 2 !important;
+
+        max-width: 480px !important;
+    }
+
+    .tp-site.tp-group .tp-showcase-info h3 {
+        font-size: 18px !important;
+    }
+
+    .tp-site.tp-group .tp-showcase-info p {
+        font-size: 10px !important;
+    }
+
+}}
+/* ==========================================
+   GROUP HOMEPAGE — WIDER HERO LAYOUT
+========================================== */
+
+.tp-site.tp-group > main > section.tp-group-hero {
+
+    display: grid !important;
+
+    width: 100% !important;
+    max-width: none !important;
+
+    grid-template-columns:
+        minmax(0, .85fr)
+        minmax(0, 1.15fr) !important;
+
+    grid-template-rows: auto !important;
+
+    /* Palapdan ang entire homepage content */
+
+    padding-inline: max(
+        5%,
+        calc((100% - 1600px) / 2)
+    ) !important;
+
+    padding-top: 45px !important;
+    padding-bottom: 45px !important;
+
+    gap: 40px !important;
+
+    align-items: center !important;
+    align-content: center !important;
+
+    min-height: calc(
+        100svh - var(--fixed-nav-height, 82px)
+    ) !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* ==========================================
+   LEFT SIDE — LARGE ORIGINAL TEXT
+========================================== */
+
+.tp-site.tp-group > main > section.tp-group-hero > .tp-hero-copy {
+
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+
+    width: 100% !important;
+    max-width: none !important;
+
+    min-width: 0 !important;
+    margin: 0 !important;
+}
+
+.tp-site.tp-group > main > section.tp-group-hero h1 {
+
+    font-family: Georgia, "Times New Roman", serif !important;
+
+    font-size: clamp(60px, 5.5vw, 100px) !important;
+
+    line-height: 1.08 !important;
+    letter-spacing: -.045em !important;
+
+    max-width: 11ch !important;
+
+    margin: 24px 0 !important;
+}
+
+
+/* ==========================================
+   RIGHT SIDE — BIGGER PROFILE CARDS
+========================================== */
+
+.tp-site.tp-group > main > section.tp-group-hero > .tp-team-showcase {
+
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+    max-width: 750px !important;
+
+    height: auto !important;
+
+    margin: 0 auto !important;
+    padding: 0 !important;
+
+    transform: none !important;
+    overflow: visible !important;
+}
+
+
+/* Palapdan ang picture arrangement */
+
+.tp-site.tp-group .tp-showcase-stage {
+
+    width: 100% !important;
+    max-width: 720px !important;
+
+    aspect-ratio: 1.3 / 1 !important;
+
+    margin: 0 auto !important;
+}
+
+
+/* Left and right cards */
+
+.tp-site.tp-group .tp-showcase-card {
+
+    width: 37% !important;
+
+    padding: 10px !important;
+    border-radius: 18px !important;
+}
+
+.tp-site.tp-group .tp-showcase-chloe {
+    left: 1% !important;
+    top: 12% !important;
+}
+
+.tp-site.tp-group .tp-showcase-john-bryan {
+    right: 1% !important;
+    top: 12% !important;
+}
+
+
+/* Center card */
+
+.tp-site.tp-group .tp-showcase-keziyah {
+
+    width: 40% !important;
+
+    left: 30% !important;
+    top: 2% !important;
+
+    z-index: 3;
+}
+
+
+/* Actual pictures */
+
+.tp-site.tp-group .tp-showcase-card .tp-showcase-photo {
+
+    width: 100% !important;
+    max-width: none !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+
+    aspect-ratio: 4 / 5 !important;
+
+    border-radius: 12px !important;
+}
+
+
+/* Names and roles */
+
+.tp-site.tp-group .tp-showcase-info h3 {
+    font-size: clamp(20px, 1.8vw, 28px) !important;
+}
+
+.tp-site.tp-group .tp-showcase-info p {
+    font-size: 13px !important;
+}
+
+
+/* Team name below pictures */
+
+.tp-site.tp-group .tp-showcase-caption {
+    margin-top: 25px !important;
+}
+
+.tp-site.tp-group .tp-showcase-caption h2 {
+    font-size: clamp(32px, 3vw, 46px) !important;
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 900px) {
+
+    .tp-site.tp-group > main > section.tp-group-hero {
+
+        grid-template-columns: minmax(0, 1fr) !important;
+
+        padding-inline: 6% !important;
+        gap: 40px !important;
+    }
+
+    .tp-site.tp-group > main > section.tp-group-hero > .tp-team-showcase {
+
+        grid-column: 1 !important;
+        grid-row: 2 !important;
+
+        max-width: 500px !important;
+    }
+
+    .tp-site.tp-group > main > section.tp-group-hero h1 {
+
+        font-size: clamp(42px, 9vw, 70px) !important;
+        max-width: none !important;
+    }
+
+    .tp-site.tp-group .tp-showcase-info h3 {
+        font-size: 18px !important;
+    }
+
+    .tp-site.tp-group .tp-showcase-info p {
+        font-size: 10px !important;
+    }
+}

@@ -1,0 +1,6 @@
+v1.6 — Individual centered layouts
+Based on Burgundy v1.5.
+Shared alignment: assets/css/portfolio.css (last section).
+Individual palette and layout: assets/css/members/chloe.css, john-bryan.css, keziyah.css.
+Group design and member data are unchanged.
+Replace theme folder after backing up local edits; preserve WordPress uploads and database.

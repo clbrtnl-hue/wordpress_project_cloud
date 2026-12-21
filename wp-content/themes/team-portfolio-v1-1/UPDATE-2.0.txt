@@ -1,0 +1,32 @@
+THE CREATIVE STACK — BURGUNDY 2.0.0
+
+Backup your currently installed theme and database before replacing the theme folder.
+This complete theme is based on the supplied v1.9.5 ZIP, not a copy of your live WordPress files.
+The later banner hero, cutout About Me, organic shape and full-screen group hero have been reconstructed from the conversation. Local images, updated personal content, and URLs that were not shared are not available in this archive.
+
+INSTALL
+Replace only wp-content/themes/team-portfolio-v1-1 with the extracted theme folder.
+Do not delete wp-content/uploads or your database. Alternatively, install the ZIP via Appearance > Themes and choose Replace current if WordPress offers it. Hard refresh the site.
+
+RESTORE YOUR LOCAL DETAILS
+Compare your backed-up inc/members/chloe.php, john-bryan.php and keziyah.php with the new ones. Copy your actual content and media URLs into the new files, retaining the new services and interests arrays. Restore any changed group-data.php values too.
+- photo: original portrait URL (also a banner fallback).
+- cover_photo: landscape photo URL for the home banner.
+- cover_position: image positioning, e.g. center 25%.
+- cutout_photo: transparent PNG or WebP for About Me.
+- gallery: URLs and captions for the six equal photo tiles.
+- services: title, label, icon, description, points (array of short capabilities).
+- interests: title, label, icon, description.
+- skills / skill_levels: retain matching keys for chart values.
+- facebook, instagram, email: contact links.
+Suggested services and unconfirmed hobbies are editable. Chloe and Bryan still need verification of sample skill ratings, and Bryan's sample education needs replacement. Confirm Chloe's school years, previous college course and the timing of her NC II. Confirm permission to publish personal contact details.
+
+EDIT DESIGN
+assets/css/refined-layout.css: final shared design and animation styles.
+assets/css/members/*.css: member-specific burgundy palettes and skill chart styles.
+assets/js/portfolio.js: typing effect, scroll animations, existing carousel, menus and contact interactions.
+inc/extra-sections.php: shared card markup and group service content.
+inc/personal-sections.php: personal education, skills, gallery, member shortcuts and contact.
+functions.php: hero templates, navigation, stylesheet enqueue.
+
+The title types once, and the scroll animations run once per element. Reduced-motion users see the full content without motion.

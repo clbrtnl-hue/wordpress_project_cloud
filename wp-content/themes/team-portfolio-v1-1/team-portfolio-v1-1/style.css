@@ -1,0 +1,13 @@
+/*
+Theme Name: Team Portfolio (v1.1)
+Theme URI: https://wordpress.org/themes/
+Author: Team Portfolio
+Description: A standalone WordPress portfolio theme featuring one group portfolio and three individual student portfolios.
+Version: 1.9.0
+Requires at least: 6.5
+Tested up to: 6.8
+Requires PHP: 7.4
+Text Domain: team-portfolio
+*/
+
+/* Shared layout: assets/css/portfolio.css; colors: group-palette.css and assets/css/members/. */

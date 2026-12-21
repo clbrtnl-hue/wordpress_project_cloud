@@ -1,0 +1,4 @@
+Version 1.9.3 — Personal résumé layout
+All three members use the same education and minimal contact layout. Skill charts differ by member: Keziyah vertical bars, Chloe individual donut charts, John Bryan horizontal lollipop chart.
+Edit content in inc/members/chloe.php, john-bryan.php, keziyah.php. Skills titles and skill_levels keys must match. Replace sample education, summary, skills and ratings for Chloe and Bryan; set sample_details to false only after verifying them. Add actual Facebook and Instagram URLs. Unconfigured social links are omitted. Keziyah's supplied address and phone are shown publicly in Education; remove or shorten them if desired.
+Shared personal sections are in inc/personal-sections.php. Shared CSS is in assets/css/portfolio.css. Member palettes and chart-specific CSS remain separate. Group portfolio is unchanged.

@@ -1,0 +1,3 @@
+Version 1.9.0 — Five-section personal portfolio
+Base: Burgundy v1.8.1. The shared PHP template renders only Home, About Me, Education, Skills and Contact for all three members. Removed Projects, Experience, Achievements and standalone Interests sections, their navigation links and personal project dialog from rendered markup; original member data remains in inc/members/ for safekeeping. Group portfolio and separate member palettes remain. Larger hero typography, portrait and rounded corners are controlled in assets/css/portfolio.css.
+Back up locally changed member details and photos before replacing the theme folder. Keep the database and uploads.
