@@ -41,7 +41,7 @@ services:
     plan: starter
     region: singapore
     repo: https://github.com/render-examples/mysql.git
-    branch: master
+    branch: main
     autoDeploy: false
     disk:
       name: mysql-wordpress-cloud-disk
