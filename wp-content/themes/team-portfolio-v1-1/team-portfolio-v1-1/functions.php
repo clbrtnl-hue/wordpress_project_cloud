@@ -34,7 +34,7 @@ function tp_header( $active = 'Home', $member = false ) {
         : array( 'Home'=>'#top', 'About'=>'#about', 'Our Team'=>'#team', 'Skills'=>'#skills', 'Projects'=>'#projects', 'Our Journey'=>'#journey', 'Contact'=>'#contact' );
     ob_start(); ?>
     <header class="tp-header">
-      <a class="tp-brand" href="<?php echo esc_url( $home ); ?>"><span class="tp-brand-mark">T</span><span><?php echo $member ? 'PERSONAL PORTFOLIO' : 'THE CREATIVE STACK'; ?></span></a>
+      <a class="tp-brand" href="<?php echo esc_url( $home ); ?>"><span class="tp-brand-mark">T</span><span><?php echo $member ? 'PERSONAL PORTFOLIO' : 'THE TRIAD'; ?></span></a>
       <button class="tp-menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
       <nav class="tp-nav" aria-label="Main navigation">
         <?php foreach ( $links as $label=>$href ) : ?><a href="<?php echo esc_url( $href ); ?>"><?php echo esc_html($label); ?></a><?php endforeach; ?>
@@ -47,10 +47,10 @@ function tp_header( $active = 'Home', $member = false ) {
 function tp_footer( $member = false ) {
     ob_start(); ?>
     <footer class="tp-footer">
-      <a class="tp-brand" href="<?php echo esc_url(home_url('/')); ?>"><span class="tp-brand-mark">T</span><span>THE CREATIVE STACK</span></a>
+      <a class="tp-brand" href="<?php echo esc_url(home_url('/')); ?>"><span class="tp-brand-mark">T</span><span>THE TRIAD</span></a>
       <p><?php echo $member ? 'A personal portfolio within our team story.' : 'Three perspectives. One shared passion for technology.'; ?></p>
       <a href="<?php echo esc_url(home_url('/')); ?>">← Back to Group Portfolio</a>
-      <small>© <?php echo esc_html( gmdate('Y') ); ?> The Creative Stack · Built with WordPress</small>
+      <small>© <?php echo esc_html( gmdate('Y') ); ?> The Triad · Built with WordPress</small>
     </footer>
     <button class="tp-back-top" type="button" aria-label="Back to top">↑</button>
     <?php return ob_get_clean();

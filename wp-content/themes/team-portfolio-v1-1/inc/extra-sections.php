@@ -187,7 +187,7 @@ function tp_render_member_shortcuts($current, $all) {
 
                 <div class="tp-switch-info">
 
-                    <strong>The Creative Stack</strong>
+                    <strong>The Triad</strong>
 
                     <small>Our collective journey</small>
 

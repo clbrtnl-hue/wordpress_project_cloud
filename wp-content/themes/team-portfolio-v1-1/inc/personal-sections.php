@@ -124,6 +124,6 @@ $render_edu = function($edu) { ?>
             <?php endforeach; ?>
         </div>
         <?php if(in_array('', $socials, true)): ?><p class="pr-social-note">Some contact links are not yet available.</p><?php endif; ?>
-        <footer class="pr-copyright"><p>© <?php echo tp_e(gmdate('Y')); ?> The Creative Stack. All rights reserved.</p><small>Personal portfolio of <?php echo tp_e($m['name']); ?></small></footer>
+        <footer class="pr-copyright"><p>© <?php echo tp_e(gmdate('Y')); ?> The Triad. All rights reserved.</p><small>Personal portfolio of <?php echo tp_e($m['name']); ?></small></footer>
     </div>
 </section>
