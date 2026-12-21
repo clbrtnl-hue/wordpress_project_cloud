@@ -1,0 +1,35 @@
+# WordPress config (secrets)
+wp-config.php
+
+# Uploads & cache
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backup*/
+wp-content/backups/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Archives in themes
+wp-content/themes/*.zip
+
+# Default WP sample themes (optional noise)
+wp-content/themes/twentytwentythree/
+wp-content/themes/twentytwentyfour/
+wp-content/themes/twentytwentyfive/
+
+# Local / env
+.env
+.env.*
+
+wordpress-7.1.4/
