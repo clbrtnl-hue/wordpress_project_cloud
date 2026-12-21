@@ -1,0 +1,353 @@
+/*
+ * ============================================================
+ * GROUP TEAM CARDS — POLISHED FLOATING CAPSULE DESIGN
+ * ============================================================
+ * EDIT THIS FILE to change the three cards on the group page.
+ *
+ * EASY EDIT GUIDE:
+ * 1. Card width / spacing       -> TEAM GRID
+ * 2. Card height / shape        -> CARD BASE
+ * 3. Vertical stagger           -> FLOATING POSITIONS
+ * 4. Photo / initials size      -> PROFILE PHOTO
+ * 5. Name / description         -> CARD TEXT
+ * 6. Interests / portfolio link -> CARD FOOTER
+ * 7. Mobile layout              -> RESPONSIVE
+ *
+ * Original Peony Garden colors are preserved:
+ * Ivory #F4F3F1 | Blush #F1CFE1 | Olive #434D20
+ * Muted #68734B | Rose #E9839D | Sage #9FA881
+ * ============================================================
+ */
+
+/* ============================================================
+   1. TEAM GRID — controls the width and distance between cards
+   ============================================================ */
+.tp-group .tp-team-section .tp-member-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  align-items: start !important;
+  gap: clamp(22px, 3.2vw, 44px) !important;
+  width: min(100%, 1120px) !important;
+  margin: 0 auto !important;
+}
+
+/* ============================================================
+   2. CARD BASE — shape, height, background and shadow
+   ============================================================ */
+.tp-group .tp-team-section .tp-member-card {
+  box-sizing: border-box !important;
+  position: relative !important;
+  min-width: 0 !important;
+  height: 420px !important;
+  overflow: hidden !important;
+
+  border: 1.5px solid rgba(255,255,255,.94) !important;
+  border-radius: 150px 150px 125px 125px !important;
+
+  /* A clearer blush/ivory surface so the card separates
+     from the pink section background. */
+  background: linear-gradient(
+    155deg,
+    rgba(255,255,255,.88) 0%,
+    rgba(248,231,239,.88) 58%,
+    rgba(241,207,225,.72) 100%
+  ) !important;
+
+  box-shadow:
+    0 16px 38px rgba(67,77,32,.085),
+    0 3px 10px rgba(67,77,32,.035),
+    inset 0 1px 0 rgba(255,255,255,.95) !important;
+
+  transition: transform .35s ease, box-shadow .35s ease !important;
+}
+
+/* ============================================================
+   3. FLOATING POSITIONS — change these values to move each card
+   ============================================================ */
+.tp-group .tp-team-section .tp-member-card:nth-child(1) {
+  margin-top: 42px !important; /* Chloe: lower */
+}
+.tp-group .tp-team-section .tp-member-card:nth-child(2) {
+  margin-top: 0 !important;    /* Bryan: highest */
+}
+.tp-group .tp-team-section .tp-member-card:nth-child(3) {
+  margin-top: 54px !important; /* Keziyah: slightly lower */
+}
+
+.tp-group .tp-team-section .tp-member-card:hover {
+  transform: translateY(-8px) !important;
+  box-shadow:
+    0 24px 46px rgba(67,77,32,.13),
+    0 5px 14px rgba(67,77,32,.045),
+    inset 0 1px 0 #fff !important;
+}
+
+/* Make the whole card act as the portfolio link. */
+.tp-group .tp-team-section .tp-member-link {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  height: 100% !important;
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+/* ============================================================
+   4. PROFILE PHOTO — circle position and size
+   ============================================================ */
+.tp-group .tp-team-section .tp-member-visual {
+  position: relative !important;
+  display: grid !important;
+  place-items: center !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  height: 188px !important;
+  flex: 0 0 188px !important;
+  padding: 22px 15px 0 !important;
+  background: transparent !important;
+}
+
+.tp-group .tp-team-section .tp-avatar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-direction: column !important;
+  box-sizing: border-box !important;
+
+  width: 112px !important;
+  height: 112px !important;
+  flex: 0 0 112px !important;
+  overflow: hidden !important;
+  border-radius: 50% !important;
+
+  background: linear-gradient(145deg, #F1CFE1 0%, #9FA881 100%) !important;
+  border: 2px solid rgba(255,255,255,.98) !important;
+  box-shadow:
+    0 9px 23px rgba(67,77,32,.13),
+    0 2px 5px rgba(67,77,32,.05) !important;
+
+  transition: transform .35s ease, box-shadow .35s ease !important;
+}
+
+.tp-group .tp-team-section .tp-member-card:hover .tp-avatar {
+  transform: translateY(-3px) scale(1.035) !important;
+  box-shadow: 0 13px 27px rgba(67,77,32,.16) !important;
+}
+
+.tp-group .tp-team-section .tp-avatar img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  border-radius: 50% !important;
+}
+
+.tp-group .tp-team-section .tp-avatar > span {
+  color: #434D20 !important;
+  font: 600 31px Georgia, "Times New Roman", serif !important;
+  line-height: 1 !important;
+}
+
+.tp-group .tp-team-section .tp-avatar small {
+  margin-top: 5px !important;
+  color: #68734B !important;
+  font-size: 7px !important;
+  letter-spacing: .12em !important;
+  text-transform: uppercase !important;
+}
+
+/* Small number at the upper-left of each capsule. */
+.tp-group .tp-team-section .tp-card-number {
+  top: 27px !important;
+  left: 25px !important;
+  color: #68734B !important;
+  font-size: 9px !important;
+  letter-spacing: .13em !important;
+}
+
+/* Arrow at the lower-right of the photo area. */
+.tp-group .tp-team-section .tp-card-arrow {
+  right: 19px !important;
+  bottom: 13px !important;
+  display: grid !important;
+  place-items: center !important;
+  width: 32px !important;
+  height: 32px !important;
+  border: 1px solid rgba(67,77,32,.17) !important;
+  border-radius: 50% !important;
+  color: #E9839D !important;
+  font-size: 15px !important;
+  transition: background .25s ease, color .25s ease !important;
+}
+
+.tp-group .tp-team-section .tp-member-card:hover .tp-card-arrow {
+  background: #E9839D !important;
+  color: #fff !important;
+}
+
+/* ============================================================
+   5. CARD TEXT — label, member name and short description
+   ============================================================ */
+.tp-group .tp-team-section .tp-member-info {
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex: 1 1 auto !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  min-width: 0 !important;
+  width: 100% !important;
+  padding: 7px 22px 18px !important;
+  text-align: center !important;
+}
+
+.tp-group .tp-team-section .tp-member-info .tp-eyebrow {
+  margin: 0 !important;
+  color: #E9839D !important;
+  font-size: 9px !important;
+  font-weight: 800 !important;
+  letter-spacing: .17em !important;
+  line-height: 1.4 !important;
+}
+
+.tp-group .tp-team-section .tp-member-info h3 {
+  width: 100% !important;
+  margin: 10px 0 8px !important;
+  color: #434D20 !important;
+  font: 400 clamp(18px, 1.45vw, 22px)/1.3 Georgia, "Times New Roman", serif !important;
+  letter-spacing: -.025em !important;
+  text-align: center !important;
+}
+
+.tp-group .tp-team-section .tp-member-info p {
+  width: 100% !important;
+  max-width: 245px !important;
+  min-height: 0 !important;
+  margin: 0 auto !important;
+  color: #68734B !important;
+  font-size: 12px !important;
+  line-height: 1.65 !important;
+  text-align: center !important;
+}
+
+/* ============================================================
+   6. CARD FOOTER — interests and portfolio link
+   ============================================================ */
+.tp-group .tp-team-section .tp-member-focus {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 245px !important;
+  min-height: 36px !important;
+  margin: 13px auto 0 !important;
+  padding: 10px 2px 0 !important;
+  border-top: 1px solid rgba(67,77,32,.14) !important;
+  color: #C96F88 !important;
+  font-size: 10px !important;
+  line-height: 1.5 !important;
+  text-align: center !important;
+}
+
+.tp-group .tp-team-section .tp-text-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  margin-top: 10px !important;
+  padding: 5px 0 !important;
+  color: #E9839D !important;
+  font-size: 9px !important;
+  font-weight: 800 !important;
+  letter-spacing: .13em !important;
+  transition: color .25s ease, gap .25s ease !important;
+}
+
+.tp-group .tp-team-section .tp-member-card:hover .tp-text-link {
+  color: #434D20 !important;
+  gap: 12px !important;
+}
+
+/* ============================================================
+   7. TABLET — keep three cards readable at medium widths
+   ============================================================ */
+@media (max-width: 900px) {
+  .tp-group .tp-team-section .tp-member-grid {
+    gap: 18px !important;
+  }
+
+  .tp-group .tp-team-section .tp-member-card {
+    height: 405px !important;
+  }
+
+  .tp-group .tp-team-section .tp-member-card:nth-child(1) {
+    margin-top: 28px !important;
+  }
+
+  .tp-group .tp-team-section .tp-member-card:nth-child(3) {
+    margin-top: 38px !important;
+  }
+
+  .tp-group .tp-team-section .tp-member-visual {
+    height: 178px !important;
+    flex-basis: 178px !important;
+  }
+
+  .tp-group .tp-team-section .tp-avatar {
+    width: 100px !important;
+    height: 100px !important;
+    flex-basis: 100px !important;
+  }
+
+  .tp-group .tp-team-section .tp-member-info {
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+  }
+}
+
+/* ============================================================
+   8. MOBILE — stack cards vertically and remove stagger
+   ============================================================ */
+@media (max-width: 650px) {
+  .tp-group .tp-team-section .tp-member-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: min(100%, 330px) !important;
+    gap: 24px !important;
+  }
+
+  .tp-group .tp-team-section .tp-member-card,
+  .tp-group .tp-team-section .tp-member-card:nth-child(n) {
+    height: 405px !important;
+    margin-top: 0 !important;
+  }
+
+  .tp-group .tp-team-section .tp-member-visual {
+    height: 188px !important;
+    flex-basis: 188px !important;
+  }
+
+  .tp-group .tp-team-section .tp-avatar {
+    width: 108px !important;
+    height: 108px !important;
+    flex-basis: 108px !important;
+  }
+
+  .tp-group .tp-team-section .tp-member-info {
+    padding: 8px 22px 20px !important;
+  }
+
+  .tp-group .tp-team-section .tp-member-info h3 {
+    font-size: 21px !important;
+  }
+
+  .tp-group .tp-team-section .tp-member-info p {
+    font-size: 12px !important;
+  }
+}
+
+/* Respect reduced-motion preferences. */
+@media (prefers-reduced-motion: reduce) {
+  .tp-group .tp-team-section .tp-member-card,
+  .tp-group .tp-team-section .tp-avatar,
+  .tp-group .tp-team-section .tp-card-arrow,
+  .tp-group .tp-team-section .tp-text-link {
+    transition: none !important;
+  }
+}

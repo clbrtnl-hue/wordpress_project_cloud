@@ -1,0 +1,88 @@
+TEAM PORTFOLIO — QUICK EDIT GUIDE
+=================================
+
+START HERE
+----------
+You do NOT need to search through the whole functions.php file to edit names
+and descriptions. The content and design have been separated into clearly
+labelled files.
+
+1) GROUP HOME PAGE — the three cards under "Meet the team"
+   File: inc/group-data.php
+
+   Edit each labelled section:
+   - CHLOE
+   - JOHN BRYAN
+   - KEZIYAH
+
+   Fields:
+   - name      = full name shown on the group card
+   - initials  = letters shown if no photo is added
+   - photo     = profile photo URL (optional)
+   - intro     = short description under the name
+   - focus     = interests / technical areas
+   - tagline   = short personal line
+
+2) INDIVIDUAL PORTFOLIO DETAILS — text on each person's page
+   Chloe:     inc/members/chloe.php
+   John Bryan: inc/members/john-bryan.php
+   Keziyah:   inc/members/keziyah.php
+
+   Each file has labels for:
+   - name, initials, photo, role, tagline, intro, about
+   - education, skills, projects, experience, achievements
+   - hobbies and contact links
+
+   Change the text between the quote marks. Keep the field names, commas,
+   and brackets. For education/projects/skills, copy an existing entry if
+   you want to add another one, then change its details.
+
+3) INDIVIDUAL PORTFOLIO DESIGN — each member has a separate CSS file
+   Chloe:      assets/css/members/chloe.css
+   John Bryan: assets/css/members/john-bryan.css
+   Keziyah:    assets/css/members/keziyah.css
+
+   These files are scoped to their own page, so changing Chloe's CSS will
+   not change Bryan's or Keziyah's design.
+
+4) GROUP TEAM CARD DESIGN
+   File: assets/css/team-cards.css
+
+   This controls the floating capsule cards on the group home page:
+   - TEAM GRID: card width and spacing
+   - CARD BASE: card height, shape, background and shadow
+   - FLOATING POSITIONS: each card's vertical position
+   - PROFILE PHOTO: circle size and placement
+   - CARD TEXT: name, label and description typography
+   - CARD FOOTER: interests and View Portfolio link
+   - TABLET / MOBILE: responsive layout
+
+   The file is divided into numbered sections with matching labels.
+   Edit only the values under the section you want to change.
+
+5) ADDING A PROFILE PHOTO
+   - Open WordPress Dashboard > Media > Add New.
+   - Upload the member's photo.
+   - Open the uploaded image and copy its File URL.
+   - Paste the URL into that person's 'photo' field in BOTH:
+       a. inc/group-data.php (for the group team card)
+       b. inc/members/[member].php (for their individual portfolio)
+   - Leave 'photo' as an empty string ('') to keep the initials placeholder.
+
+6) IMPORTANT
+   - Keep the original Peony Garden palette:
+     Ivory #F4F3F1 | Blush #F1CFE1 | Olive #434D20
+     Muted #68734B | Rose #E9839D | Sage #9FA881
+   - Do not paste the old temporary red-outline test CSS.
+   - After changing files, save them and hard-refresh the site with Ctrl+Shift+R.
+   - If WordPress/cache plugin is active, clear its cache too.
+   - Make a backup before editing PHP files.
+
+MAIN FILE MAP
+-------------
+Group card text:              inc/group-data.php
+All individual portfolio text: inc/members/
+All individual member CSS:    assets/css/members/
+Floating group cards CSS:     assets/css/team-cards.css
+Shared/global CSS:             style.css and assets/css/portfolio.css
+PHP functions / layout:        functions.php

@@ -1,0 +1,13 @@
+/*
+ * JOHN BRYAN'S PERSONAL PORTFOLIO DESIGN
+ * Edit only Bryan's visual style in this file.
+ * Palette: Peony Garden — sage emphasis.
+ */
+.tp-person-john-bryan { --member-accent:#9FA881; --member-soft:#F4F3F1; --member-sage:#9FA881; }
+.tp-person-john-bryan .tp-person-hero { background:linear-gradient(135deg,#9FA881 0%,#F4F3F1 78%) !important; }
+.tp-person-john-bryan .tp-person-avatar { border:1px solid #9FA881 !important; background:linear-gradient(145deg,#F4F3F1,#9FA881) !important; }
+.tp-person-john-bryan .tp-section-head .tp-eyebrow,
+.tp-person-john-bryan .tp-kicker { color:#68734B !important; }
+.tp-person-john-bryan .tp-person-hero h1 em { color:#434D20 !important; }
+.tp-person-john-bryan .tp-skill-card { border-top:3px solid #9FA881 !important; }
+.tp-person-john-bryan .tp-project-card { border-color:rgba(159,168,129,.45) !important; }

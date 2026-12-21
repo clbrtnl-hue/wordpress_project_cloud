@@ -1,0 +1,13 @@
+/*
+ * KEZIYAH'S PERSONAL PORTFOLIO DESIGN
+ * Edit only Keziyah's visual style in this file.
+ * Palette: Peony Garden — ivory, blush and rose emphasis.
+ */
+.tp-person-keziyah { --member-accent:#E9839D; --member-soft:#F4F3F1; --member-sage:#9FA881; }
+.tp-person-keziyah .tp-person-hero { background:linear-gradient(135deg,#F4F3F1 0%,#F1CFE1 100%) !important; }
+.tp-person-keziyah .tp-person-avatar { border:1px solid #E9839D !important; background:linear-gradient(145deg,#F1CFE1,#9FA881) !important; }
+.tp-person-keziyah .tp-section-head .tp-eyebrow,
+.tp-person-keziyah .tp-kicker { color:#E9839D !important; }
+.tp-person-keziyah .tp-person-hero h1 em { color:#68734B !important; }
+.tp-person-keziyah .tp-skill-card { border-top:3px solid #E9839D !important; }
+.tp-person-keziyah .tp-project-card { border-color:rgba(233,131,157,.4) !important; }
