@@ -3,6 +3,8 @@ builder = "DOCKERFILE"
 dockerfilePath = "Dockerfile"
 
 [deploy]
+# Railway Apache image can load multiple MPMs; force prefork for PHP.
+startCommand = "/bin/bash -c \"a2dismod mpm_event mpm_worker || true; a2enmod mpm_prefork || true; exec docker-entrypoint.sh apache2-foreground\""
 healthcheckPath = "/wp-admin/install.php"
 healthcheckTimeout = 300
 restartPolicyType = "ON_FAILURE"
